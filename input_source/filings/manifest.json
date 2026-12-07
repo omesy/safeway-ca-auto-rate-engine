@@ -1,0 +1,1087 @@
+[
+  {
+    "tracking": "PERR-134193184",
+    "filing_type": "Rate/Rule",
+    "disposition": "Withdrawn",
+    "submitted": "2024-07-26",
+    "disposed": "2024-08-08",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Rating Manual Safeway 010125.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "13b837be2eafd33f8b1e736bd1ddf1018e2811a9807532d604bcd4e184006e65"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "46ff062d5f041889080e3cb24706b9917a983b362cde8634bf45d08bf8264828"
+      },
+      {
+        "file": "01 PriorAppRateAPL 06-05-2023 - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "643bc8467d6e1eed6d08d587756dcfe39f786018940cbc2b410d197f3e489e18"
+      },
+      {
+        "file": "01 PriorAppRateAPL 06-05-2023 - Safeway 2024 Q1.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "6daeb3a781cff6b666366cca8b0fd172bd11e32a87b0ef00c42781e6eac0efec"
+      },
+      {
+        "file": "02 PriorAppRateTl 04-18-2024 - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "fac0d320d933adc0f1cc0455d1e15194fc3129433d62f3882e529a97d796648a"
+      },
+      {
+        "file": "02 PriorAppRateTl 04-18-2024 - Safeway 2024 Q1.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "f1dd256ec193be541ef0d4d6fceefdca02cc79cb53a1784e86d25045a764b675"
+      },
+      {
+        "file": "04 StdExhTl 10-19-2023 - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "28b8a69fd1044854e73b714b6cd7a2404cd5fe2bdd9a3c47539be2df22e73990"
+      },
+      {
+        "file": "04 StdExhTl 10-19-2023 - Safeway 2024 Q1.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "8293cfc98de4a30f1c4f1f0fb66ecf0d1ad1f039176a48cd7fdc859063f874cf"
+      },
+      {
+        "file": "05 COVID-19 Rate Filing Questionnaire - 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "67b25c44df23e2cc66dbed716af4c5605a418bdb1557fd46478f3b4c4340ca0c"
+      },
+      {
+        "file": "06 Supplemental-COVID-19-Exposure-and-Premium-Template-06-03-2021.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "6fb026ddb9b45bf9f67110e61a8c182de62eef20086695817ba2a7b7a245e807"
+      },
+      {
+        "file": "06 Supplemental-COVID-19-Exposure-and-Premium-Template-06-03-2021.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "7a880ac3aace0292e9275355fb0c0b3637c851525b1dad8313530b467e515e40"
+      },
+      {
+        "file": "Affidavit-pdf Safeway.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "d66120a9cfd2a5211ebdc28bf60bc846c92eb65b5508514dee2c2c20e544e6b5"
+      },
+      {
+        "file": "00 Safeway CA Rate & Rule Filing Memo 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "823b29911b7f01a8c1e5bf5d5816736fd0607a20802c7ca51ed30a8b0d21538a"
+      },
+      {
+        "file": "Rating Manual Safeway 010125 (Marked).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "a3e813cc27a12db7ae4b669ab7f67de69a2eea347316f76943cc6ed49f9a08ec"
+      },
+      {
+        "file": "Rating Manual Safeway January 1 2025 (Current) - approved CDI # 23-1811.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "e5b9d5907e74ad57a39a19c9ba9507ac55aa5be106788832f4e322580d90d363"
+      },
+      {
+        "file": "Rating Manual Safeway July 1 2024 (Current) - approved CDI # 23-708.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "47d4577970c05a35e2212a56b29d50e3a3889b748098e5f445a9457fe980bc92"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025 (Current) - approved CDI # 23-1811.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "0b0c50e9ea5dc923deaff451b5ccbdc8a31c8249da8c2a176a9f2dd9bad4221d"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025 (Marked).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "176d1f4ce0f822bb75106b175526e954267e68a92a76036711c08f10119671e9"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective June 1 2023 (Current) - approved CDI # 23-708.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "d205819e33012d99efa6036b7f62bdd9f66672ec3925c3d1ded7b38e9b9d2be1"
+      },
+      {
+        "file": "PK Authorization - SIC.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "2e9a5307d0b8d6b0cb051aec56b1b65b62e83e129a64ead8fe5d45849cac0611"
+      },
+      {
+        "file": "03 Filing Exhibits - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9c533980898510b1f15d013b55a87a32187d893b9f7a3b6b81e2c6b1bcdcf505"
+      },
+      {
+        "file": "03 Filing Exhibits - Safeway 2024 Q1.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "fa1322090655d6860f5885882a7d675060a0defb9516d691587f82edf62dfe45"
+      },
+      {
+        "file": "04B Exhibit 19 Paid Loss and ALAE Reconciliation - 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "c67918b3656fdb5b7fe13149294426641add71d2763c02314525fb5699ab4db0"
+      },
+      {
+        "file": "04B Exhibit 19 Paid Loss and ALAE Reconciliation - 2024 Q1.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "cf96d2018243cc2da97ac5d24df4432e951ef26c54a31f07627e245b3e7d3be7"
+      },
+      {
+        "file": "07A SuppQtrDevTl - Liability.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "2af286247bb46aca3dddd55a8c27b86e86b8180c463deb27ad1a819fb6755a03"
+      },
+      {
+        "file": "07A SuppQtrDevTl - Liability.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "92ab258f4d84679cb75c060710489e8ed1c2ffaf41a86f1b2436ae7feef342f7"
+      },
+      {
+        "file": "07B SuppQtrDevTl - Ph Dam.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "acf19e5768cc2844c0e62d366b50f89f2a53fe81b2263b14d95256fd2fe9f0ab"
+      },
+      {
+        "file": "07B SuppQtrDevTl - Ph Dam.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "a5ca818eb0721ba35d0f77417d1abadebce2c1d741ec6e56106035b08f6cedcd"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "2a41174c93f74077bcbe85be0008589425960ee90f29c4f88b6087aea652493d"
+      },
+      {
+        "file": "PERR-134193184.pdf",
+        "schedule": null,
+        "sha256": "6a2822939195616b2dc1afa8a6570431d43bad473bda17844db9c9d7d14db22d"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134207626",
+    "filing_type": "Rate",
+    "disposition": "Approved",
+    "submitted": "2024-08-09",
+    "disposed": "2024-10-09",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Rating Manual Safeway 010125.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "8ba1a299d2427ff0e5068a97ec8091dd22f73f9947891bded31e7df425ba0e76"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "46ff062d5f041889080e3cb24706b9917a983b362cde8634bf45d08bf8264828"
+      },
+      {
+        "file": "00 Safeway CA Filing Memo 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "823b29911b7f01a8c1e5bf5d5816736fd0607a20802c7ca51ed30a8b0d21538a"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective June 1 2023 (Current) - approved CDI # 23-708.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "d205819e33012d99efa6036b7f62bdd9f66672ec3925c3d1ded7b38e9b9d2be1"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025 (Marked).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "176d1f4ce0f822bb75106b175526e954267e68a92a76036711c08f10119671e9"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025 (Current) - approved CDI # 23-1811.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "0b0c50e9ea5dc923deaff451b5ccbdc8a31c8249da8c2a176a9f2dd9bad4221d"
+      },
+      {
+        "file": "Rating Manual Safeway July 1 2024 (Current) - approved CDI # 23-708.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "47d4577970c05a35e2212a56b29d50e3a3889b748098e5f445a9457fe980bc92"
+      },
+      {
+        "file": "Rating Manual Safeway January 1 2025 (Current) - approved CDI # 23-1811.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "e5b9d5907e74ad57a39a19c9ba9507ac55aa5be106788832f4e322580d90d363"
+      },
+      {
+        "file": "Rating Manual Safeway 010125 (Marked).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "47cd079cc13f98a9794612b0fcaebebecb7615a0292af641e849a9c05c5522d0"
+      },
+      {
+        "file": "Signed LOAs - 2024 - SIC.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8733cda0d3e18a9334d6050baf7084707857a54929dc13110ba815e749df6c8a"
+      },
+      {
+        "file": "07A SuppQtrDevTl - Liability.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "92ab258f4d84679cb75c060710489e8ed1c2ffaf41a86f1b2436ae7feef342f7"
+      },
+      {
+        "file": "07A SuppQtrDevTl - Liability.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "2af286247bb46aca3dddd55a8c27b86e86b8180c463deb27ad1a819fb6755a03"
+      },
+      {
+        "file": "04B Exhibit 19 Paid Loss and ALAE Reconciliation - 2024 Q1.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "cf96d2018243cc2da97ac5d24df4432e951ef26c54a31f07627e245b3e7d3be7"
+      },
+      {
+        "file": "04B Exhibit 19 Paid Loss and ALAE Reconciliation - 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "c67918b3656fdb5b7fe13149294426641add71d2763c02314525fb5699ab4db0"
+      },
+      {
+        "file": "03 Filing Exhibits - Safeway 2024 Q1.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "fa1322090655d6860f5885882a7d675060a0defb9516d691587f82edf62dfe45"
+      },
+      {
+        "file": "03 Filing Exhibits - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9c533980898510b1f15d013b55a87a32187d893b9f7a3b6b81e2c6b1bcdcf505"
+      },
+      {
+        "file": "07B SuppQtrDevTl - Ph Dam.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "acf19e5768cc2844c0e62d366b50f89f2a53fe81b2263b14d95256fd2fe9f0ab"
+      },
+      {
+        "file": "07B SuppQtrDevTl - Ph Dam.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "a5ca818eb0721ba35d0f77417d1abadebce2c1d741ec6e56106035b08f6cedcd"
+      },
+      {
+        "file": "04 StdExhTl 10-19-2023 - Safeway 2024 Q1.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "28b8a69fd1044854e73b714b6cd7a2404cd5fe2bdd9a3c47539be2df22e73990"
+      },
+      {
+        "file": "04 StdExhTl 10-19-2023 - Safeway 2024 Q1.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "8293cfc98de4a30f1c4f1f0fb66ecf0d1ad1f039176a48cd7fdc859063f874cf"
+      },
+      {
+        "file": "05 COVID-19 Rate Filing Questionnaire - 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "67b25c44df23e2cc66dbed716af4c5605a418bdb1557fd46478f3b4c4340ca0c"
+      },
+      {
+        "file": "06 Supplemental-COVID-19-Exposure-and-Premium-Template-06-03-2021.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "6fb026ddb9b45bf9f67110e61a8c182de62eef20086695817ba2a7b7a245e807"
+      },
+      {
+        "file": "06 Supplemental-COVID-19-Exposure-and-Premium-Template-06-03-2021.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "7a880ac3aace0292e9275355fb0c0b3637c851525b1dad8313530b467e515e40"
+      },
+      {
+        "file": "01 PriorAppRateAPL 06-05-2023 - Safeway 2024 Q1 (2024 08 01).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "500d4c2413bf5d4c6a7f79914a89240d528fbddc5f9ade1aa172b6eebac64f2b"
+      },
+      {
+        "file": "01 PriorAppRateAPL 06-05-2023 - Safeway 2024 Q1 (2024 08 01).xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "772cd633a9db216b39551b31bc667cde2a6b8c9aaf59003221816426e62ebcf8"
+      },
+      {
+        "file": "02 PriorAppRateTl 04-18-2024 - Safeway 2024 Q1 (2024 09 03).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "05cfa84add08c2d7495f0ed8c86a65179d91edc31d17b8bccde46732cf22a10d"
+      },
+      {
+        "file": "02 PriorAppRateTl 04-18-2024 - Safeway 2024 Q1 (2024 09 03).xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "16f2414c99ce813bb761863e9fff287de2fe845326808ffb1cdd47dfb9538980"
+      },
+      {
+        "file": "Rating Example.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "258cc84d2f2a410f2d7cd85c169f47fb0bcdc78e1f35c7191836db47f3c4ce34"
+      },
+      {
+        "file": "Rating Example.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "054556a040c6c85c2c85edb807ca47fe29071b6284b7c4baf8d8470118f5965e"
+      },
+      {
+        "file": "Rating Examples - 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "99d476455527822adf126b3fe09455af543d84e5236f6a4a4e1ab00c39110be8"
+      },
+      {
+        "file": "Rating Examples - 2024.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "b141755e0d41c8fc3675b49757fa733e74cf7545d269d00041d7b6f3504ddec9"
+      },
+      {
+        "file": "CDI Objections 2024 08 29 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "5440da2750a72ce3a0778729856e5c47625c0d843c0aae919b6a2a52be0ab70f"
+      },
+      {
+        "file": "Affidavit  signed.pdf",
+        "schedule": null,
+        "sha256": "ea4d0702d0369570fa36fd29b4a502fc2c3fa13c12b0083bb0102a500d962899"
+      },
+      {
+        "file": "Policy Displacement Prems Greater than 25%  - Proposed Rates 1-1-2025 v07112024.pdf",
+        "schedule": null,
+        "sha256": "1957aa90bf66e1e57b518d6a9f38c80fc52bbf103c1b328bf33e19791d87312a"
+      },
+      {
+        "file": "Policy Displacement Prems Greater than 25%  - Proposed Rates 1-1-2025 v07112024.xlsx",
+        "schedule": null,
+        "sha256": "61a321c87506da042207899bfde4bfe46d55a2eee82019aa15652a132e228cde"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "7e8ee0c2ca11e48ec5b8393a4ca850a8adc1be4d97fdaa569bd15590a0f23f22"
+      },
+      {
+        "file": "PERR-134207626.pdf",
+        "schedule": null,
+        "sha256": "c5f7dee57d28fee36c4e90dbbc020637101f1aa69bcd961780e430566a4e5b9a"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134228158",
+    "filing_type": "Auto Class Plan",
+    "disposition": "Approved",
+    "submitted": "2024-08-28",
+    "disposed": "2024-10-24",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective January 1 2025 (Current) - approved CDI # 23-1811.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "0b0c50e9ea5dc923deaff451b5ccbdc8a31c8249da8c2a176a9f2dd9bad4221d"
+      },
+      {
+        "file": "Underwriting Guide--Safeway Ins Co Effective June 1 2023 (Current) - approved CDI # 23-708.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "d205819e33012d99efa6036b7f62bdd9f66672ec3925c3d1ded7b38e9b9d2be1"
+      },
+      {
+        "file": "ClassPlanApplication02012019 - Safeway Symbol 2024.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "1d29e7fd71af13b4922c83b6bb5111729724ba0114f177a5d6aae7c163958bd6"
+      },
+      {
+        "file": "ClassPlanApplication02012019 - Safeway Symbol 2024.xls",
+        "schedule": "Supporting Documentation",
+        "sha256": "be633961cd1acf649c261a8b421de692def4d2bebe8f8c7911b026210747294b"
+      },
+      {
+        "file": "CA Affidavit_signed.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "cc9ab8df8df6db1097c43457a346f1ffda6d0d55031e0d07919a1c3a09f664e0"
+      },
+      {
+        "file": "Exhibit 1 - Filing Memo.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "781d0b035ca118b3f8a620ccbf887a2eef9f7e8b8133fa07321151d21f42b272"
+      },
+      {
+        "file": "Exhibit 2 - Filing History.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "2aa0a814675c02cb8e5c6a6e8ffe647595aa57ec06ae18afb9086473f388da89"
+      },
+      {
+        "file": "Exhibit 3 - Data Availability.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "7015f7b2082a76d89a9420744b62da755ac469fb9391a678776d2d179fdac40e"
+      },
+      {
+        "file": "Exhibit 13 - Underwriting Guidelines.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "d370c3b4bcd500daff6e8246cdd480aa961835a4826c7d2183850c468fc7bcbe"
+      },
+      {
+        "file": "Exhibit 14 - Symbols and Vehicle Series.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "c1e8faed919603e3e46cbd39ff44e0266c6c99a95270331fab97a0bc8f396456"
+      },
+      {
+        "file": "Signed LOAs - 2024 - SIC.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8733cda0d3e18a9334d6050baf7084707857a54929dc13110ba815e749df6c8a"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "7611a8c0bbcbc8af7b25309824f4ed08ba394622f4b8ef8e2d680b0d520b2052"
+      },
+      {
+        "file": "PERR-134228158.pdf",
+        "schedule": null,
+        "sha256": "6bd02f450e6daf239521a1ed206965d76cbe0f1e8f876f98decab83d50d37cc8"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134796404",
+    "filing_type": "Form",
+    "disposition": "Approved",
+    "submitted": "2026-01-21",
+    "disposed": "2026-04-08",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "CA PolicyJacket APOL 04012026.pdf",
+        "schedule": "Forms",
+        "sha256": "94924df0061bc4add6db408656dd935d526183e82c6a901ff4eea1cd9f42a26d"
+      },
+      {
+        "file": "PriorAppRateAPL.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "2e9b23e70d0ea9232ceb2afd3c1757b5391938cd6ebba4f9fe5b8f3e4a17d542"
+      },
+      {
+        "file": "PriorAppRateAPL.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "86307a3e9e8a37ca5e8bd184045d648560250f666eef0f96d4a1362f363f6a6a"
+      },
+      {
+        "file": "Exhibit 1 - Filing History.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "0ce41de4ea4e32167827d66c3016abafcd43db2217aaec56aafecf85f7447e7b"
+      },
+      {
+        "file": "Exhibit 19.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "c22893843351177cf55f488dc9091c6c9f4dad387a192eb814e77687bea53628"
+      },
+      {
+        "file": "Exhibit 19.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "afcada5a67b76b1e71896b2603b10b2f0bfe293e08ecd225c77a4e5817552c9a"
+      },
+      {
+        "file": "Affidavit - signed.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "c07e816068ad4cfc5c3583e8b3291b2202bebf70a94f816cbb37745fc8da7290"
+      },
+      {
+        "file": "Safeway CA For Revision Form Filing Memo.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "616d79ed41987d4a80ccbb988709e03a63c011b130eefb9989a9b539f6819838"
+      },
+      {
+        "file": "CA PolicyJacket APOL 01012025.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "7f9062cdf40323536bbe7dad123dbad1f3167ad9b53c2a967083d5af4aec5005"
+      },
+      {
+        "file": "CA Policy Jacket APOL Redline.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "7fd85c824cca905be8355a995c60d7e8e0c0c96566df70c41da1c67b3190d09c"
+      },
+      {
+        "file": "SIC  LOA - 2026.pdf",
+        "schedule": null,
+        "sha256": "369cb5bcafc595a87e6caaf59002a1e2044933cf9362e17febb30c442e76ca36"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "46c776402418f6a0922fdd51c1a247c297dcd1187c03445c2a4537aa8f979a2f"
+      },
+      {
+        "file": "PERR-134796404.pdf",
+        "schedule": null,
+        "sha256": "e011ea81604a41975da9ee7a7ddf0a06f0a49e6fa5b8334035e7ea13ce830621"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134824969",
+    "filing_type": "Rate",
+    "disposition": "Rejected at Intake",
+    "submitted": "2026-02-04",
+    "disposed": "2026-02-23",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Rating Manual Safeway 070126 - revised 021726.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "b8b1e20b9c5881280873caf65ecd2a0171cd8cda29d5aef8762f0f9d6fa6ec49"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8badc3488a775503b9c2ab7a3d5d919b3a41aab2eedcdf98db8423acbce14ce6"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "67ff2e3ef6c0fb4586937708124394a47b0089e31bedb24239fff7ee614bc794"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "a0b5e6eb934fded3701c638cd30c2576e3a6839d823ce36b191c6a258e961b0b"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "a463ce125bb546375650d874dd07237c3223d60d32b89afa899ae515f70b1137"
+      },
+      {
+        "file": "CA Affidavit - Safeway PPA 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "1ac29da1f7d21d38eb6642793d21a87a986f4e2ae42de114cccede75246f76c1"
+      },
+      {
+        "file": "02 PriorAppRateTl 10-22-2025 - No Var - Safeway 2025 Q3 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "10432b7ab98332e9435f919f9d5e78346728cb628085562149222e072f24330e"
+      },
+      {
+        "file": "02 PriorAppRateTl 10-22-2025 - No Var - Safeway 2025 Q3 - revised 021826.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "1cb745c7381d6776b6953b5fb059012c2abe94cd8fcc4cc6eb8b685dad7f2c37"
+      },
+      {
+        "file": "StackedRateChangeTl.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "670bd22b7574bc91ff4cb8f36aa0bc04348bfb5c59d1c798f029ea5edc9730b1"
+      },
+      {
+        "file": "StackedRateChangeTl.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "d3586ad67b9a1a42092d78108b9cc1be20667b0d0f47be5f91b39b5fdbe6b574"
+      },
+      {
+        "file": "00 Safeway CA Rate & Rule Filing Memo 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "840100fc7dc5e6728ef01515da655ed79b06776cbcb1ad6512b562822fc8fe4c"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "b25e2daffd54da89f9843c351ab256c739de123a3f7120787396d83f568422a3"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 - revised 021826.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "19e10f41c38388a5a0c707f52fa6b952e753bec178f5feb59c8f5d5be0ba93f6"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "3407a3289da0ec8b9ab1c46db640b9e4b9e98b59f41bf78116b971d490b91900"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 021826.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "b27cd481cde98da7c299859fd1150e645189088dfaafde166a5bfee2380f7bc6"
+      },
+      {
+        "file": "Rating Manual Safeway 010125 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8ba1a299d2427ff0e5068a97ec8091dd22f73f9947891bded31e7df425ba0e76"
+      },
+      {
+        "file": "Rating Manual Safeway 070126 (Marked) - revised 021726.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9d6e9558375be20d282b20ef6fa9a7ee91ed8eb1e2305702f65049ae3ff2c7e5"
+      },
+      {
+        "file": "CA Underwriting Guide--Safeway Ins Co Effective 01012025 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9d6b7dc5a1c2866286d4c8c7f2ffa6653bf3ddbbdf7d07f9f1278981ec9a9b5d"
+      },
+      {
+        "file": "CDI Objections 2026 02 12 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "0b3d6e2fc9a55209825b30498781126edae0cde290f0bb490c7c209a02e16792"
+      },
+      {
+        "file": "PERR-134824969 Rejection Letter.pdf",
+        "schedule": "Correspondence",
+        "sha256": "5429df55037828c3266c619f5bf3c447cd34adf5b15e40ff0e2eec38a3351eb5"
+      },
+      {
+        "file": "Objection PERR-134824969.pdf",
+        "schedule": "Correspondence",
+        "sha256": "eadaefd8463f2263494cc3d00db995830bcb08ae702248720ecc5d5a94c3c87a"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.pdf",
+        "schedule": null,
+        "sha256": "eaba7635a169becb93163936ff5a6762ee355adf306d02f40a59f5049b5f2eb7"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.xlsm",
+        "schedule": null,
+        "sha256": "af1fcee70ecb42fb78d174c666693ba5be013e687604e6de887621a3ae89c8ac"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 - revised 021826.pdf",
+        "schedule": null,
+        "sha256": "d882aa8536612c31677795e7519eef86ac1701f2741b19b7ced3ed61fe588d6f"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 - revised 021826.xlsm",
+        "schedule": null,
+        "sha256": "f5a5ff7b574d759a4a179036e364b03606086e0ed8bf9d4ebb8ff6edc8b4dd0f"
+      },
+      {
+        "file": "SIC  LOA - 2026.pdf",
+        "schedule": null,
+        "sha256": "369cb5bcafc595a87e6caaf59002a1e2044933cf9362e17febb30c442e76ca36"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "ee6519be521b17244ada385c1b7e3703a9ea848dca212a566115f7cf3ec3b2ec"
+      },
+      {
+        "file": "PERR-134824969.pdf",
+        "schedule": null,
+        "sha256": "38df4259452e9de034637629c5311f01a0f21c7b46ec12fbce510cbda376fa48"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134855530",
+    "filing_type": "Rate",
+    "disposition": "Withdrawn",
+    "submitted": "2026-02-25",
+    "disposed": "2026-02-25",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Rating Manual Safeway 070126 - revised 021726.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "b8b1e20b9c5881280873caf65ecd2a0171cd8cda29d5aef8762f0f9d6fa6ec49"
+      },
+      {
+        "file": "00 Safeway CA Rate & Rule Filing Memo 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "840100fc7dc5e6728ef01515da655ed79b06776cbcb1ad6512b562822fc8fe4c"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 - revised 021826.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "19e10f41c38388a5a0c707f52fa6b952e753bec178f5feb59c8f5d5be0ba93f6"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "b25e2daffd54da89f9843c351ab256c739de123a3f7120787396d83f568422a3"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 021826.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "b27cd481cde98da7c299859fd1150e645189088dfaafde166a5bfee2380f7bc6"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "3407a3289da0ec8b9ab1c46db640b9e4b9e98b59f41bf78116b971d490b91900"
+      },
+      {
+        "file": "CA Underwriting Guide--Safeway Ins Co Effective 01012025 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9d6b7dc5a1c2866286d4c8c7f2ffa6653bf3ddbbdf7d07f9f1278981ec9a9b5d"
+      },
+      {
+        "file": "Rating Manual Safeway 070126 (Marked) - revised 021726.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9d6e9558375be20d282b20ef6fa9a7ee91ed8eb1e2305702f65049ae3ff2c7e5"
+      },
+      {
+        "file": "Rating Manual Safeway 010125 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8ba1a299d2427ff0e5068a97ec8091dd22f73f9947891bded31e7df425ba0e76"
+      },
+      {
+        "file": "02 PriorAppRateTl 10-22-2025 - No Var - Safeway 2025 Q3 - revised 021826.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "1cb745c7381d6776b6953b5fb059012c2abe94cd8fcc4cc6eb8b685dad7f2c37"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8badc3488a775503b9c2ab7a3d5d919b3a41aab2eedcdf98db8423acbce14ce6"
+      },
+      {
+        "file": "02 PriorAppRateTl 10-22-2025 - No Var - Safeway 2025 Q3 - revised 021826.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "10432b7ab98332e9435f919f9d5e78346728cb628085562149222e072f24330e"
+      },
+      {
+        "file": "StackedRateChangeTl.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "d3586ad67b9a1a42092d78108b9cc1be20667b0d0f47be5f91b39b5fdbe6b574"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "67ff2e3ef6c0fb4586937708124394a47b0089e31bedb24239fff7ee614bc794"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "a0b5e6eb934fded3701c638cd30c2576e3a6839d823ce36b191c6a258e961b0b"
+      },
+      {
+        "file": "StackedRateChangeTl.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "670bd22b7574bc91ff4cb8f36aa0bc04348bfb5c59d1c798f029ea5edc9730b1"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "a463ce125bb546375650d874dd07237c3223d60d32b89afa899ae515f70b1137"
+      },
+      {
+        "file": "04 StdExhTl 10-22-2025 - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "b8a1b7476bd708cefd0bbae0525d728c1a371b757bbaa29c5864cc90629941dc"
+      },
+      {
+        "file": "04 StdExhTl 10-22-2025 - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "57a06651e73f28ac6ea1ab613bb8d67fcf5146f816a12740a4cf92b3016fea91"
+      },
+      {
+        "file": "SIC  LOA - 2026.pdf",
+        "schedule": null,
+        "sha256": "369cb5bcafc595a87e6caaf59002a1e2044933cf9362e17febb30c442e76ca36"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 - revised 021826.xlsm",
+        "schedule": null,
+        "sha256": "f5a5ff7b574d759a4a179036e364b03606086e0ed8bf9d4ebb8ff6edc8b4dd0f"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 - revised 021826.pdf",
+        "schedule": null,
+        "sha256": "d882aa8536612c31677795e7519eef86ac1701f2741b19b7ced3ed61fe588d6f"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.pdf",
+        "schedule": null,
+        "sha256": "eaba7635a169becb93163936ff5a6762ee355adf306d02f40a59f5049b5f2eb7"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.xlsm",
+        "schedule": null,
+        "sha256": "af1fcee70ecb42fb78d174c666693ba5be013e687604e6de887621a3ae89c8ac"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "644d0b6f0e4b7abcb02aaca4a69e06c49ebdd299b30960c348e8970f13ecb4ca"
+      },
+      {
+        "file": "PERR-134855530.pdf",
+        "schedule": null,
+        "sha256": "154bcac5cbd13ecf036e14dae047d9771bcaa277c941197934c5c9d7a2b157f7"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134856483",
+    "filing_type": "Rate",
+    "disposition": "Approved",
+    "submitted": "2026-02-27",
+    "disposed": "2026-06-24",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Rating Manual Safeway 070126 - revised 061026.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "19ef5dc24d8e08fa52a0b5c10e56f0cf57468e5c6a179c2bec01d8b063579747"
+      },
+      {
+        "file": "00 Safeway CA Rate & Rule Filing Memo 2026 (2026-06-10).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "043cf79cc984cfd266641fa565de3f8eba66293f9ba5439f8a8339c2da6d9a41"
+      },
+      {
+        "file": "Rating Manual Safeway 070126 - marked -revised 061026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8b1d512bbd19bf05caa3f215f2a9429e3ecdfdcfc771db0e507561ec2324b0a4"
+      },
+      {
+        "file": "CA Underwriting Guide--Safeway Ins Co Effective 01012025 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "9d6b7dc5a1c2866286d4c8c7f2ffa6653bf3ddbbdf7d07f9f1278981ec9a9b5d"
+      },
+      {
+        "file": "Rating Manual Safeway 010125 - Current.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8ba1a299d2427ff0e5068a97ec8091dd22f73f9947891bded31e7df425ba0e76"
+      },
+      {
+        "file": "02 PriorAppRateTl 01-14-2026 - No Var - Safeway 2025 Q3 (2026-06-10).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "5183ed5c6f1c065ea4c9f88d60aab29544c285a2fba1f175a116b1bddcded475"
+      },
+      {
+        "file": "02 PriorAppRateTl 01-14-2026 - No Var - Safeway 2025 Q3 (2026-06-10).xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "4071730390a902493d3ae8beeb1eda8d967a63b4e1122be274114bad7edf0490"
+      },
+      {
+        "file": "04 StdExhTl 10-22-2025 - Safeway 2025 Q3 with ISO 2025Q3 (2026 06 10).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "5445fde40ee51630aaed4077234b91964850f259cfc1bad7a213f43e882c98b5"
+      },
+      {
+        "file": "04 StdExhTl 10-22-2025 - Safeway 2025 Q3 with ISO 2025Q3 (2026 06 10).xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "23d320943e16e0e5fa74b34f4fafc9c4665504bc7783ffef585cb947b20ec093"
+      },
+      {
+        "file": "StackedRateChangeTl (2026-06-10).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "ffaa37fb64b9968fa509ad2c0f18c5ca8c0533f5602e27e4dd31622bf7fbc4c6"
+      },
+      {
+        "file": "StackedRateChangeTl (2026-06-10).xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "2962300818683dc762535416c4ecd0b51f6054e8f03e967588e704c35604d8fc"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8badc3488a775503b9c2ab7a3d5d919b3a41aab2eedcdf98db8423acbce14ce6"
+      },
+      {
+        "file": "05 Supplemental-COVID-19-Exposure-and-Premium-Tl-06-03-2021 - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "67ff2e3ef6c0fb4586937708124394a47b0089e31bedb24239fff7ee614bc794"
+      },
+      {
+        "file": "COVID-19 Rate Filing Questionnaire - 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "981ceb73e73a359f491ee9b4d15fd7e0d2ed95d1bef76548d0a2641e61856713"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "a0b5e6eb934fded3701c638cd30c2576e3a6839d823ce36b191c6a258e961b0b"
+      },
+      {
+        "file": "06A SuppQtrDevTl 6-5-2023 - Liability - Safeway 2025 Q3.xlsm",
+        "schedule": "Supporting Documentation",
+        "sha256": "a463ce125bb546375650d874dd07237c3223d60d32b89afa899ae515f70b1137"
+      },
+      {
+        "file": "CA Affidavit - Safeway PPA 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "1ac29da1f7d21d38eb6642793d21a87a986f4e2ae42de114cccede75246f76c1"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 061026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8a85dbbf83083bdf481d5fdc13557b8610affae4abd2d170d29fa30fcf31d2fd"
+      },
+      {
+        "file": "Rating Examples - 2026 - revised 061026.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "5d7390ffc64c18c141dabf1ed839287738b1702b2f959c43953046475669defd"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 (2026-06-10).pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "1fc5dd4dce50a46e155fe70360d6e085af03203c62f71b0427627208eec36ad2"
+      },
+      {
+        "file": "03 Safeway Filing Exhibits - 2025 Q3 (2026-06-10).xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "4fffe2bdc5df5256bb8c81259096aa520225e53681d20fb06d4d458ecb7c0f20"
+      },
+      {
+        "file": "CDI Objections 2026 03 04 - Response Letter.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "77467b4f512aeb65d493b7a389ae4342ed9998eebbd46955a5e51f12366e2447"
+      },
+      {
+        "file": "CDI Objections 2026 04 21 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "4f3d721efa35296dd40aebf5c5797468a82aeedc9640db021d106ed75f37d5c1"
+      },
+      {
+        "file": "CDI Objections 2026 06 04 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "4244f6f1f8d799f1229b65ade5f6efca129142444bc4b63bb2250ac175bee5b4"
+      },
+      {
+        "file": "CDI Objections 2026 06 11 - Response.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "26636ba99125055fad13f7de65d7b6914e283c3d9832910a6596d3b99cc1d528"
+      },
+      {
+        "file": "SIC  LOA - 2026.pdf",
+        "schedule": null,
+        "sha256": "369cb5bcafc595a87e6caaf59002a1e2044933cf9362e17febb30c442e76ca36"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 (2026 06 10).pdf",
+        "schedule": null,
+        "sha256": "a7a3d9f9841d7610c50d0c3b9fe666bc24c6fa00327001bbc99d796b49fbcf37"
+      },
+      {
+        "file": "01 PriorAppRateAPL 10-22-2025  - Safeway 2025 Q3 (2026 06 10).xlsm",
+        "schedule": null,
+        "sha256": "60f646e409d488f23e2c69cde9b542ae11097e5f4e8caf2231e57fcbdf8908fd"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.pdf",
+        "schedule": null,
+        "sha256": "eaba7635a169becb93163936ff5a6762ee355adf306d02f40a59f5049b5f2eb7"
+      },
+      {
+        "file": "06B SuppQtrDevTl 6-5-2023 - Ph Dam  - Safeway 2025 Q3.xlsm",
+        "schedule": null,
+        "sha256": "af1fcee70ecb42fb78d174c666693ba5be013e687604e6de887621a3ae89c8ac"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "f756a14edc225b5fe96d4d7616483fc51ecbdf11d3a863a62c36c765844376d9"
+      },
+      {
+        "file": "PERR-134856483.pdf",
+        "schedule": null,
+        "sha256": "880b5a43d1a1e297331f47edf0f4b1045b2db44f428e8dcb9cac29c5599fb5f9"
+      }
+    ]
+  },
+  {
+    "tracking": "PERR-134905770",
+    "filing_type": "Auto Class Plan",
+    "disposition": "Approved",
+    "submitted": "2026-04-10",
+    "disposed": "2026-07-10",
+    "company": "Safeway Insurance Company (NAIC 12521)",
+    "documents": [
+      {
+        "file": "Underwriting Guide- Safeway Ins Co Eff August 1 2025 Unmarked 060126.pdf",
+        "schedule": "Rate/Rule",
+        "sha256": "5cd3951c028e8cfb86013a806eded73d0f8544a5cbe75f6e3bc1fbda0d0e96b5"
+      },
+      {
+        "file": "Affidavit -Safeway CA Symbol Filing 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "713d97734f58d02a2b17caa0582fa0d922b653b36572bf6b2fb942ad72c084be"
+      },
+      {
+        "file": "ClassPlanApplication02012019 - Safeway Symbol 2026.xls",
+        "schedule": "Supporting Documentation",
+        "sha256": "a291ae055e8a21b80b0774b6a51325ce615ee5b102b3dd72a879804797209fe8"
+      },
+      {
+        "file": "ClassPlanApplication02012019 - Safeway Symbol 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "e6c131ae9896ca35d795b8dbba8a3a37f17e06e20f3b7cd08c5a07032e313707"
+      },
+      {
+        "file": "Exhibit 3 - Data Availability - Revised.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "f776bd3d38d035a8e5c8d3d5dde33c1dd1484f28f60a42fed7e3ae42a6425fd4"
+      },
+      {
+        "file": "Exhibit 1 - Filing Memo.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "5828b94cdb2966a6fe2130d81adad3bee10cd442e6191f938fbb3744cee1b773"
+      },
+      {
+        "file": "Exhibit 2 - Filing History.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "55d676f83c78cdfe7c0ec03f33eae27038b90014943771aa58b86c190223f678"
+      },
+      {
+        "file": "Exhibit 13 - Underwriting Guidelines.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "5c1d2aa12347093c8fea4b9f8c54814066adc1eb8dac98fd61af3f6a5f8cca8c"
+      },
+      {
+        "file": "Exhibit 14 - Symbols and Vehicle Series.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "d65f198b66f0bc18ed75639b55f91be7af4aff973e6c39019d3318861baa9c74"
+      },
+      {
+        "file": "SY-AA-2025-013.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "b3d6b92c9de11e67fee0e8c8efec1d7a092a611489b25061ad94e46e1ef1fa7a"
+      },
+      {
+        "file": "CDI Objections 2026 04 24 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "72f043f38f7498499bf4b79b8e35983f3b227a06f0e659da7684b19ffddf9e08"
+      },
+      {
+        "file": "Underwriting Guide- Safeway Ins Co Effective August 1 2025 Marked 060126.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "7aa0a14ff4ca9e96438681bd50786f5f5366e6bccae5c63386f30fc2d8913f13"
+      },
+      {
+        "file": "CDI Objections 2026 05 19 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "0d6f10868fa55a9e8dc14f6522b9d02cefd3b219a7ca56f5ecc56aff3e5f9904"
+      },
+      {
+        "file": "CDI Objections 2026 05 27 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "cb3b6c93473fabe6c05fb475817d4b1facd892d221d3e9caea814c884be1a9d3"
+      },
+      {
+        "file": "Impact Study - ISO Circular SY-AA-2025-013.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "16330811bf49ccea37141cf5544834fa4f7f72a32567b6e62fa87b5f887ae60c"
+      },
+      {
+        "file": "Rating Examples - 2026.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "8a85dbbf83083bdf481d5fdc13557b8610affae4abd2d170d29fa30fcf31d2fd"
+      },
+      {
+        "file": "Rating Examples - 2026.xlsx",
+        "schedule": "Supporting Documentation",
+        "sha256": "5d7390ffc64c18c141dabf1ed839287738b1702b2f959c43953046475669defd"
+      },
+      {
+        "file": "CDI Objections 2026 06 25 - Responses.pdf",
+        "schedule": "Supporting Documentation",
+        "sha256": "50a09d658164e37efd6cebfd2357a0c20d8acd5d54a12ebc05450d4e1408caa5"
+      },
+      {
+        "file": "Class Plan symbol filings questions 20260526.pdf",
+        "schedule": "Correspondence",
+        "sha256": "2fc14326fe424aee16cbcd7a8bfe400344bdf0c9ecd795f96109a970087e3088"
+      },
+      {
+        "file": "SIC  LOA - 2026.pdf",
+        "schedule": null,
+        "sha256": "369cb5bcafc595a87e6caaf59002a1e2044933cf9362e17febb30c442e76ca36"
+      },
+      {
+        "file": "Usage Agreement.pdf",
+        "schedule": null,
+        "sha256": "838d3f35335cdb4c9320694df74401b4422c089c3fa58061e0416717abf6b8ce"
+      },
+      {
+        "file": "PERR-134905770.pdf",
+        "schedule": null,
+        "sha256": "4748bdc8b4a1308f4a5fe7f4a510e8f40809711515a9fc222ddd0e0066a94b40"
+      }
+    ]
+  }
+]

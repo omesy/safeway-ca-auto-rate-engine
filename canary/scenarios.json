@@ -1,0 +1,288 @@
+{
+ "_about": "Fixed canary quotes. 'request' is a canonical /v1/quote body; 'site' holds the quote form's own labels; 'last_site' is the price the live site showed on 'observed'. Synthetic people and contacts only.",
+ "contact": {
+  "email": "walk11.test@example.com",
+  "phone": "(310) 555-0111"
+ },
+ "scenarios": [
+  {
+   "id": "insured-two-vehicles-full-coverage",
+   "title": "Insured, two vehicles, full coverage",
+   "observed": "2026-12-05",
+   "last_site": {
+    "total_premium": "1846.00",
+    "total_fees": "33.76"
+   },
+   "request": {
+    "effective_date": "2026-12-20",
+    "garaging_zip": "90034",
+    "drivers": [
+     {
+      "first_name": "Testa",
+      "last_name": "Walkeleven",
+      "date_of_birth": "1962-03-10",
+      "relation": "self",
+      "marital_status": "single",
+      "years_licensed": 40,
+      "mvr_checked": true,
+      "sr22": "no"
+     }
+    ],
+    "vehicles": [
+     {
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Prius",
+      "use": "commute",
+      "annual_miles": 12000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 34,
+       "coll": 38
+      }
+     },
+     {
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "use": "commute",
+      "annual_miles": 9000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 34,
+       "coll": 18
+      }
+     }
+    ],
+    "coverages": {
+     "bodily_injury_property_damage": "100/300/50",
+     "uninsured_motorist_bodily_injury": "30/60",
+     "medical_payments": 1000,
+     "vehicles": [
+      {
+       "comprehensive_deductible": 500,
+       "collision_deductible": 500,
+       "cdw": true
+      },
+      {
+       "comprehensive_deductible": 500,
+       "collision_deductible": 500,
+       "cdw": true
+      }
+     ]
+    },
+    "prior_insurance": {
+     "status": "continuous",
+     "proof_available": true
+    }
+   },
+   "site": {
+    "drivers": [
+     {
+      "gender": "M"
+     }
+    ],
+    "vehicles": [
+     {
+      "make": "TOYOTA",
+      "model": "PRIUS L ECO/LE/XLE/2020 ED",
+      "style": "4 DOOR HATCHBACK"
+     },
+     {
+      "make": "FORD",
+      "model": "F-150 SUPERCREW",
+      "style": "PICKUP 4X4 4 DOOR"
+     }
+    ]
+   }
+  },
+  {
+   "id": "student-good-student-med",
+   "title": "Student as named insured, Good Student, Medical Payments",
+   "observed": "2026-12-05",
+   "last_site": {
+    "total_premium": "2308.00",
+    "total_fees": "40.88"
+   },
+   "request": {
+    "effective_date": "2026-12-20",
+    "garaging_zip": "90034",
+    "drivers": [
+     {
+      "first_name": "Testb",
+      "last_name": "Walkeleven",
+      "date_of_birth": "2007-05-01",
+      "relation": "self",
+      "marital_status": "single",
+      "years_licensed": 2,
+      "gpa": 3.5,
+      "mvr_checked": true,
+      "sr22": "no"
+     }
+    ],
+    "vehicles": [
+     {
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Prius",
+      "use": "commute",
+      "annual_miles": 12000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 34,
+       "coll": 38
+      }
+     }
+    ],
+    "coverages": {
+     "bodily_injury_property_damage": "30/60/15",
+     "medical_payments": 1000
+    },
+    "prior_insurance": {
+     "status": "continuous",
+     "proof_available": true
+    }
+   },
+   "site": {
+    "drivers": [
+     {
+      "gender": "F"
+     }
+    ],
+    "vehicles": [
+     {
+      "make": "TOYOTA",
+      "model": "PRIUS L ECO/LE/XLE/2020 ED",
+      "style": "4 DOOR HATCHBACK"
+     }
+    ]
+   }
+  },
+  {
+   "id": "insured-daughter-three-vehicles",
+   "title": "Insured and daughter, three vehicles, full coverage",
+   "observed": "2026-12-05",
+   "last_site": {
+    "total_premium": "5153.00",
+    "total_fees": "42.64"
+   },
+   "request": {
+    "effective_date": "2026-12-20",
+    "garaging_zip": "90034",
+    "drivers": [
+     {
+      "first_name": "Testa",
+      "last_name": "Walkeleven",
+      "date_of_birth": "1962-03-10",
+      "relation": "self",
+      "marital_status": "single",
+      "years_licensed": 40,
+      "mvr_checked": true,
+      "sr22": "no"
+     },
+     {
+      "first_name": "Testb",
+      "last_name": "Walkeleven",
+      "date_of_birth": "2007-05-01",
+      "relation": "child",
+      "marital_status": "single",
+      "years_licensed": 2,
+      "good_student": false,
+      "mvr_checked": true,
+      "sr22": "no"
+     }
+    ],
+    "vehicles": [
+     {
+      "year": 2021,
+      "make": "Toyota",
+      "model": "Prius",
+      "use": "commute",
+      "annual_miles": 12000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 34,
+       "coll": 38
+      }
+     },
+     {
+      "year": 2018,
+      "make": "Ford",
+      "model": "F-150",
+      "use": "commute",
+      "annual_miles": 9000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 34,
+       "coll": 18
+      }
+     },
+     {
+      "year": 2008,
+      "make": "Honda",
+      "model": "Civic",
+      "use": "commute",
+      "annual_miles": 7000,
+      "one_way_miles": 9,
+      "iso_symbol": {
+       "comp": 13,
+       "coll": 13
+      }
+     }
+    ],
+    "coverages": {
+     "bodily_injury_property_damage": "100/300/50",
+     "uninsured_motorist_bodily_injury": "30/60",
+     "medical_payments": 1000,
+     "vehicles": [
+      {
+       "comprehensive_deductible": 500,
+       "collision_deductible": 500,
+       "cdw": true
+      },
+      {
+       "comprehensive_deductible": 500,
+       "collision_deductible": 500,
+       "cdw": true
+      },
+      {
+       "comprehensive_deductible": 500
+      }
+     ]
+    },
+    "prior_insurance": {
+     "status": "continuous",
+     "proof_available": true
+    }
+   },
+   "site": {
+    "drivers": [
+     {
+      "gender": "M"
+     },
+     {
+      "gender": "F",
+      "relationship": "DAUGHTER"
+     }
+    ],
+    "vehicles": [
+     {
+      "make": "TOYOTA",
+      "model": "PRIUS L ECO/LE/XLE/2020 ED",
+      "style": "4 DOOR HATCHBACK"
+     },
+     {
+      "make": "FORD",
+      "model": "F-150 SUPERCREW",
+      "style": "PICKUP 4X4 4 DOOR"
+     },
+     {
+      "make": "HONDA",
+      "model": "CIVIC LX",
+      "style": "4 DOOR SEDAN"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+Safeway Insurance Co. (NAIC 12521) - CA personal auto - 6-month term
+Rates: PERR-134856483 (eff. 2026-07-01, Approved 2026-06-24, +0.7%); rules: Underwriting Guide (PERR-134905770, eff. 2026-07-10)
+
+Driver assignment: vehicle 1 <- Florian Corvinfell (Self); vehicle 2 <- Marcus Corvinfell (Spouse)
+
+Coverage line                                          Premium
+Bodily Injury and Property Damage                      1372.00
+Uninsured Motorist Bodily Injury                          0.00
+Medical Payments                                          0.00
+Comprehensive Coverage                                   59.00
+Collision Coverage                                      250.00
+Uninsured Motorist Property Damage                        0.00
+Collision Deductable Waiver (CDW)                         0.00
+Rental (max daily/days)                                   0.00
+Comprehensive Coverage (vehicle 2)                       45.00
+Collision Coverage (vehicle 2)                          107.00
+Uninsured Motorist Property Damage (vehicle 2)            0.00
+Collision Deductable Waiver (CDW) (vehicle 2)             0.00
+Rental (max daily/days) (vehicle 2)                       0.00
+Total premium                                          1833.00
+Fees                                                     33.76
+TOTAL 6-MONTH COST                                     1866.76
+
+Confidence: vehicle 1 physical damage=medium, vehicle 2 physical damage=medium, liability/UM/med=high
+
+Requested vs priced:
+  - {'status': 'all coverages priced exactly as requested'}
+
+Underwriting eligibility:
+  - no underwriting acceptability issue found in the supplied inputs
+
+Assumptions made for you:
+  - vehicle 1.symbol: comp 11.873 / coll 3.802  (no VIN; used symbol observed on Safeway site for 2021|TOYOTA|PRIUS (walk_09) - not from filing)
+  - vehicle 2.symbol: comp 8.562 / coll 1.845  (no VIN; used symbol observed on Safeway site for 2018|FORD|F-150 (walk_09) - not from filing)
+  - policy.new_business: True  (quote is new business: renewal factor 1.000, new-business policy fee)
+
+Inputs that could change this price:
+  - MVR / violations detail (points assumed 0)
+  - VIN (no ISO symbol; physical-damage symbol inferred)
+  - prior insurance proof (site warns it can change the quote)
+
+Filings excluded:
+  - PERR-134193184: Withdrawn 2024-08-08
+  - PERR-134824969: Rejected at intake 2026-02-23
+  - PERR-134855530: Withdrawn 2026-02-25
+  - PERR-134796404: Form filing (policy jacket, eff. 2026-04-01) - no rates
+  - PERR-134207626: Superseded on 2026-07-01 by PERR-134856483
+  - PERR-134228158: Superseded on 2026-07-10 by PERR-134905770
+
+Engine v6; walk match: anchors 10/10, points 498/524, lines 8311/8332
+
+Full calculation trace: 129 steps (use --json); each step cites its table, page and filing.

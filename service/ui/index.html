@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safeway CA Auto Rate Engine</title>
+<style>
+  :root {
+    --ink: #1d2733; --muted: #5d6b7a; --line: #dde3ea; --bg: #f5f7fa; --card: #fff;
+    --brand: #0b4f8a; --brand-soft: #e8f1fa; --ok: #1b7f4b; --ok-soft: #e6f5ec;
+    --warn: #9a6200; --warn-soft: #fff4dc; --bad: #b42318; --bad-soft: #fdecea;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--brand); color: #fff; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+  header h1 { font-size: 18px; margin: 0; font-weight: 600; }
+  header .facts { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+  header .facts span { background: rgba(255,255,255,.14); padding: 3px 8px; border-radius: 10px; }
+  header .facts span.stale { background: #fff4dc; color: #6b4500; }
+  main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px; padding: 20px 24px; align-items: start; }
+  main > section { min-width: 0; }
+  @media (max-width: 767.98px) {
+    main { grid-template-columns: minmax(0, 1fr); padding: 12px; gap: 12px; }
+    header { padding: 12px; }
+    .grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; min-width: 0; overflow-wrap: anywhere; }
+  .card h2 { font-size: 15px; margin: 0 0 4px; }
+  .card > p.lead { color: var(--muted); margin: 0 0 12px; font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px 12px; }
+  label.f { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); }
+  label.f span.hint { font-size: 11px; color: #8a96a3; }
+  label.chk { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+  input, select { font: inherit; padding: 6px 8px; border: 1px solid #c5ced8; border-radius: 6px; background: #fff; color: var(--ink); min-width: 0; }
+  input:not([type=checkbox]):not([type=radio]), select { width: 100%; max-width: 100%; box-sizing: border-box; }
+  input:focus, select:focus { outline: 2px solid #7fb2e5; border-color: var(--brand); }
+  :focus-visible { outline: 3px solid #1d6fd1 !important; outline-offset: 2px; }
+  input[aria-invalid=true], select[aria-invalid=true] { border-color: var(--bad); background: var(--bad-soft); }
+  .ferr { color: var(--bad); font-size: 11px; }
+  .scroll { overflow-x: auto; max-width: 100%; }
+  .scroll > table { min-width: 100%; }
+  button { font: inherit; border-radius: 6px; border: 1px solid #c5ced8; background: #fff; padding: 6px 12px; cursor: pointer; color: var(--ink); }
+  button:hover { background: #f0f3f7; }
+  button.primary { background: var(--brand); color: #fff; border-color: var(--brand); font-weight: 600; padding: 9px 18px; }
+  button.primary:hover { background: #093f6e; }
+  button.link { border: none; background: none; color: var(--brand); padding: 2px 4px; }
+  button.danger { color: var(--bad); }
+  .sub { border: 1px solid var(--line); border-radius: 8px; padding: 12px; margin-top: 10px; background: #fbfcfd; }
+  .sub-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-weight: 600; }
+  .row { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; }
+  .row > label.f { flex: 1 1 140px; min-width: 0; }
+  .row > label.f.narrow { flex: 0 1 90px; }
+  /* sticky price summary */
+  #summary { position: sticky; top: 0; z-index: 5; box-shadow: 0 4px 12px rgba(16, 24, 40, .08); max-height: 30vh; overflow-y: auto; padding: 10px 14px; }
+  #summary .total { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+  #summary .srow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; font-size: 12px; color: var(--muted); margin-top: 3px; }
+  #summary .srow .bad { color: var(--bad); font-weight: 600; }
+  #sticky-eligibility, #sticky-filing, #sticky-site { flex: 0 1 auto; white-space: normal; overflow: visible; text-overflow: unset; }
+  #sticky-confidence { flex: 1 1 12rem; min-width: 0; }
+  @media (max-width: 767.98px) {
+    #summary { padding: 8px 12px; }
+    #summary .total .big { font-size: 22px; }
+  }
+  .pill { display: inline-block; padding: 0 8px; border-radius: 999px; font-size: 11px; font-weight: 600; line-height: 18px; }
+  .pill.ok { background: var(--ok-soft); color: var(--ok); }
+  .pill.warn { background: var(--warn-soft); color: var(--warn); }
+  .step { scroll-margin-top: 32vh; }
+  table.conf { overflow-wrap: normal; }
+  table.conf th.lvl, table.conf td.lvl { white-space: nowrap; min-width: 7ch; width: 1%; }
+  table.conf td.cause { overflow-wrap: anywhere; }
+  #sticky-why { color: var(--brand); font-weight: 600; }
+  ul.rvp { margin: 4px 0 0; padding-left: 18px; }
+  .decline { border: 2px solid var(--bad); background: var(--bad-soft); color: #7a1a12; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+  .decline h3 { margin: 0 0 4px; font-size: 15px; }
+  .decoded { font-size: 12px; margin-top: 6px; padding: 6px 8px; border-radius: 6px; background: var(--brand-soft); }
+  .decoded.err { background: var(--bad-soft); color: var(--bad); }
+  .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12px; }
+  /* timeline */
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .step { position: relative; padding: 0 0 18px 44px; }
+  .step::before { content: ""; position: absolute; left: 15px; top: 30px; bottom: 0; width: 2px; background: var(--line); }
+  .step:last-child::before { display: none; }
+  .badge { position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; background: #e9edf2; color: var(--muted); border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+  .step.ok .badge { background: var(--ok-soft); color: var(--ok); }
+  .step.warn .badge { background: var(--warn-soft); color: var(--warn); }
+  .step.bad .badge { background: var(--bad-soft); color: var(--bad); }
+  .step.idle { opacity: .75; }
+  .step h3 { margin: 4px 0 2px; font-size: 15px; }
+  .step .what { color: var(--muted); font-size: 12px; margin: 0 0 6px; }
+  .step .body { font-size: 13px; }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; color: var(--brand); font-size: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 12px; margin-top: 6px; }
+  th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; background: #f8fafc; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.src { color: var(--muted); font-size: 11px; }
+  tr.subtotal td { font-weight: 700; background: #f8fafc; }
+  tr.cov { cursor: pointer; }
+  tr.cov:hover td { background: var(--brand-soft); }
+  tr.cov td:first-child::before { content: "▸ "; color: var(--brand); }
+  tr.cov.open td:first-child::before { content: "▾ "; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+  .chip { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #eef1f5; }
+  .chip.high { background: var(--ok-soft); color: var(--ok); }
+  .chip.medium { background: var(--warn-soft); color: var(--warn); }
+  .chip.low { background: var(--bad-soft); color: var(--bad); }
+  .note { padding: 8px 10px; border-radius: 6px; margin: 6px 0; font-size: 13px; }
+  .note.ok { background: var(--ok-soft); color: #14532d; }
+  .note.warn { background: var(--warn-soft); color: #6b4500; }
+  .note.bad { background: var(--bad-soft); color: #7a1a12; }
+  .note.info { background: var(--brand-soft); color: #0b3a66; }
+  .total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 4px 0 8px; }
+  .total .big { font-size: 30px; font-weight: 700; }
+  ul.plain { margin: 4px 0; padding-left: 18px; }
+  pre { background: #0f1720; color: #d6e2ee; padding: 10px; border-radius: 6px; overflow: auto; font-size: 11px; max-height: 360px; max-width: 100%; white-space: pre; overflow-wrap: normal; }
+  .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid #c5ced8; border-top-color: var(--brand); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Safeway CA Auto Rate Engine</h1>
+  <div class="facts" id="facts"><span>loading engine information…</span></div>
+</header>
+<main>
+  <section id="form-col" aria-label="Quote inputs"></section>
+  <section aria-label="How the quote was built">
+    <div class="card" id="summary" hidden aria-live="polite"></div>
+    <div class="card">
+      <h2 id="result-title">How a quote is built</h2>
+      <p class="lead" id="result-lead">Fill in the form (or load an example) and press <b>Get quote</b>. Each step below then shows what the engine did, which rule or manual page it used, and anything it had to assume.</p>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div class="card" id="raw-card" hidden>
+      <h2>Raw data</h2>
+      <p class="lead">Exactly what was sent to and returned by <code>POST /v1/quote</code>.</p>
+      <div class="actions">
+        <button id="dl-json">Download response (JSON)</button>
+        <button id="copy-curl">Copy as curl command</button>
+        <span id="copy-msg" class="small muted"></span>
+      </div>
+      <details><summary>Request</summary><pre id="raw-req"></pre></details>
+      <details><summary>Response</summary><pre id="raw-resp"></pre></details>
+    </div>
+  </section>
+</main>
+<script>
+"use strict";
+
+// ---------- options (mirror service/schema.py) ----------
+const BIPD = ["30/60/15", "50/100/25", "50/100/50", "100/300/25", "100/300/50", "100/300/100"];
+const MED = [500, 1000, 2000, 5000];
+const DEDS = [100, 200, 250, 500, 1000, 2000];
+const RENTAL = [20, 30, 40, 50];
+const RELATION = [["self", "Named insured (self)"], ["spouse", "Spouse"], ["child", "Child"], ["parent", "Parent"], ["other_relative", "Other relative"], ["other", "Other"]];
+const MARITAL = [["single", "Single"], ["married", "Married"], ["widowed", "Widowed"], ["divorced", "Divorced"], ["separated", "Separated"], ["domestic_partner", "Domestic partner"]];
+const USE = [["pleasure", "Pleasure"], ["commute", "Commute"], ["business", "Business"], ["artisan", "Artisan"]];
+const ANTI = [["none", "None"], ["alarm_only", "Alarm only"], ["active", "Active"], ["passive", "Passive"], ["lojack", "LoJack"], ["tele_trac", "Tele-Trac"], ["other", "Other"]];
+const INCIDENT = [["minor", "Minor violation (e.g. speeding)"], ["major", "Major violation (e.g. DUI, reckless)"], ["accident_pd", "Accident, property damage only"], ["accident_bi", "Accident with bodily injury"]];
+const COV = { BIPD: "Bodily injury & property damage (liability)", UMBI: "Uninsured motorist bodily injury", MED: "Medical payments",
+  COMP: "Comprehensive", COLL: "Collision", CDW: "Collision deductible waiver (CDW)", UMPD: "Uninsured motorist property damage", RENTAL: "Rental reimbursement" };
+const LABELS = { effective_date: "effective date", term_months: "policy term", renewal_years: "years with Safeway", garaging_zip: "garaging ZIP",
+  first_name: "first name", last_name: "last name", date_of_birth: "date of birth", relation: "relationship", marital_status: "marital status",
+  years_licensed: "years licensed", gpa: "GPA", vin: "VIN", year: "year", make: "make", model: "model", use: "use", annual_miles: "annual miles",
+  one_way_miles: "one-way miles", bodily_injury_property_damage: "liability limits", uninsured_motorist_bodily_injury: "uninsured motorist limits",
+  medical_payments: "medical payments", comprehensive_deductible: "comprehensive deductible", collision_deductible: "collision deductible",
+  rental_daily: "rental", comp: "comprehensive symbol", coll: "collision symbol", kind: "type", date: "date" };
+
+// ---------- tiny DOM helper (text only, never innerHTML with data) ----------
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v === undefined || v === null || v === false) continue;
+    if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (k === "class") e.className = v;
+    else if (k === "html") throw new Error("no html");
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat(Infinity)) if (c !== null && c !== undefined && c !== false) e.append(c instanceof Node ? c : String(c));
+  return e;
+}
+const tbl = (attrs, ...kids) => h("div", { class: "scroll" }, h("table", attrs, ...kids));
+
+// Each form object knows its API path (drivers[0], coverages.vehicles[1], ...) so error fields land next to their input.
+const PATH = new WeakMap();
+const at = (obj, path) => { PATH.set(obj, path); return obj; };
+const pathOf = (obj, key) => (PATH.get(obj) ? PATH.get(obj) + "." : "") + key;
+let FIELD_ERRORS = [];
+const $ = id => document.getElementById(id);
+const money = x => x === null || x === undefined || x === "" ? "–" : Number(x).toLocaleString("en-US", { style: "currency", currency: "USD" });
+const pretty = s => String(s ?? "").replace(/_/g, " ");
+
+// ---------- state ----------
+let EXAMPLES = [], VERSION = null, state = null, loadedExample = null, dirty = false, last = null;
+
+function blankDriver(self) {
+  return { first_name: "", last_name: "", date_of_birth: "", relation: self ? "self" : "child", marital_status: "single",
+           years_licensed: undefined, mvr_checked: false, sr22: "unknown", incidents: [] };
+}
+function blankVehicle() { return { vin: "", use: "commute", annual_miles: 12000, anti_theft: "none", cov: {} }; }
+function blankState() {
+  const eff = new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10);
+  return { effective_date: eff, term_months: 6, renewal_years: 0, garaging_zip: "", price_ranges: true,
+           prior_insurance: { status: "unknown", proof_available: null },
+           drivers: [blankDriver(true)], vehicles: [blankVehicle()],
+           coverages: { bodily_injury_property_damage: "30/60/15" } };
+}
+function fromRequest(req) {
+  const s = JSON.parse(JSON.stringify(req));
+  const covs = (s.coverages && s.coverages.vehicles) || [];
+  s.vehicles = s.vehicles.map((v, i) => ({ ...v, cov: covs[i] || {} }));
+  delete s.coverages.vehicles;
+  s.drivers.forEach(d => { d.incidents = d.incidents || []; });
+  if (s.price_ranges === undefined) s.price_ranges = true;
+  if (s.renewal_years === undefined) s.renewal_years = 0;
+  if (s.term_months === undefined) s.term_months = 6;
+  s.drivers.forEach(d => { if (d.sr22 === undefined) d.sr22 = "unknown"; });
+  if (!s.prior_insurance) s.prior_insurance = { status: "unknown", proof_available: null };
+  return s;
+}
+function clean(o) {
+  if (Array.isArray(o)) return o.map(clean);
+  if (o && typeof o === "object") {
+    const r = {};
+    for (const [k, v] of Object.entries(o)) {
+      if (v === undefined || v === "" || v === null) continue;
+      const c = clean(v);
+      if (c && typeof c === "object" && !Array.isArray(c) && !Object.keys(c).length) continue;
+      r[k] = c;
+    }
+    return r;
+  }
+  return o;
+}
+function toRequest() {
+  const s = JSON.parse(JSON.stringify(state));
+  const covs = s.vehicles.map(v => v.cov || {});
+  s.vehicles.forEach(v => { delete v.cov; if (v.iso_symbol && !(v.iso_symbol.comp && v.iso_symbol.coll)) delete v.iso_symbol; });
+  while (covs.length && !Object.values(covs[covs.length - 1]).some(x => x !== undefined && x !== "" && x !== false)) covs.pop();
+  s.coverages.vehicles = covs;
+  return clean(s);
+}
+
+// ---------- form widgets ----------
+function touch() { dirty = true; }
+function inp(obj, key, type = "text", extra = {}) {
+  const v = obj[key];
+  const { upper, ...attrs } = extra;
+  return h("input", { type, value: v ?? "", "data-path": pathOf(obj, key), ...attrs, oninput: e => {
+    const raw = e.target.value;
+    obj[key] = raw === "" ? undefined : (type === "number" ? Number(raw) : (upper ? raw.toUpperCase() : raw));
+    touch();
+  } });
+}
+function sel(obj, key, options, { blank, num, bool } = {}) {
+  const conv = raw => raw === "" ? undefined : num ? Number(raw) : bool ? raw === "true" : raw;
+  const s = h("select", { "data-path": pathOf(obj, key), onchange: e => { obj[key] = conv(e.target.value); touch(); } });
+  if (blank) s.append(h("option", { value: "" }, blank));
+  for (const o of options) {
+    const [val, lab] = Array.isArray(o) ? o : [o, o];
+    s.append(h("option", { value: val, selected: obj[key] !== undefined && String(obj[key]) === String(val) }, lab));
+  }
+  return s;
+}
+function atFault(x) {
+  return h("select", { "data-path": pathOf(x, "at_fault"), onchange: e => { const v = e.target.value; x.at_fault = v === "" ? undefined : v === "yes"; touch(); } },
+    [["", "Unknown"], ["yes", "Yes"], ["no", "No"]].map(([v, l]) =>
+      h("option", { value: v, selected: (x.at_fault === undefined ? "" : x.at_fault ? "yes" : "no") === v }, l)));
+}
+function chk(obj, key, label) {
+  return h("label", { class: "chk" }, h("input", { type: "checkbox", "data-path": pathOf(obj, key), checked: !!obj[key], onchange: e => { obj[key] = e.target.checked; touch(); } }), label);
+}
+
+// Error fields from the API, shown next to the input they name (or its nearest container).
+function applyFieldErrors() {
+  document.querySelectorAll(".ferr").forEach(e => e.remove());
+  document.querySelectorAll("[aria-invalid]").forEach(e => { e.removeAttribute("aria-invalid"); e.removeAttribute("aria-describedby"); });
+  FIELD_ERRORS.forEach((f, n) => {
+    const el = document.querySelector(`[data-path="${CSS.escape(f.path)}"]`) || document.querySelector(`[data-path^="${CSS.escape(f.path)}"]`);
+    if (!el) return;
+    const id = `ferr-${n}`;
+    el.setAttribute("aria-invalid", "true");
+    el.setAttribute("aria-describedby", id);
+    const msg = h("span", { class: "ferr", id, role: "alert" }, f.message);
+    (el.type === "checkbox" ? el.closest("label") : el).after(msg);
+  });
+}
+const field = (label, el, hint) => h("label", { class: "f" }, label, el, hint ? h("span", { class: "hint" }, hint) : null);
+
+function renderForm() {
+  const col = $("form-col");
+  col.replaceChildren();
+  at(state, "");
+  at(state.coverages, "coverages");
+
+  const exSel = h("select", { id: "example", "aria-label": "Example quote",
+      onchange: e => { const x = EXAMPLES.find(ex => ex.id === e.target.value); if (x) loadExample(x); } },
+    h("option", { value: "" }, "— choose an example —"),
+    EXAMPLES.map(x => h("option", { value: x.id, selected: loadedExample && loadedExample.id === x.id }, x.title)));
+  col.append(h("div", { class: "card" },
+    h("h2", {}, "Start"),
+    h("p", { class: "lead" }, "Load a quote that was also priced on Safeway's live website, or start from a blank form."),
+    h("div", { class: "actions" }, exSel,
+      h("button", { onclick: () => { loadedExample = null; state = blankState(); dirty = false; FIELD_ERRORS = []; renderForm(); renderSteps(null); } }, "Blank form")),
+    loadedExample ? h("div", { class: "note info small" }, `Loaded “${loadedExample.title}”. Safeway's site charged ${money(loadedExample.site_price.total_premium)} + ${money(loadedExample.site_price.total_fees)} fees for it on ${loadedExample.site_price.observed}.`) : null));
+
+  // policy
+  col.append(h("div", { class: "card" },
+    h("h2", {}, "1. Policy"),
+    h("p", { class: "lead" }, "The effective date picks which filed rates apply; the ZIP picks the rating territory."),
+    h("div", { class: "grid" },
+      field("Effective date", inp(state, "effective_date", "date")),
+      field("Garaging ZIP", inp(state, "garaging_zip", "text", { maxlength: 5, inputmode: "numeric", placeholder: "90034" })),
+      field("Term", sel(state, "term_months", [[6, "6 months"], [12, "12 months"]], { num: true })),
+      field("Years with Safeway", inp(state, "renewal_years", "number", { min: 0 }), "0 = new business")),
+    (() => {
+      const pi = state.prior_insurance = state.prior_insurance || { status: "unknown", proof_available: null };
+      at(pi, "prior_insurance");
+      return h("div", { class: "sub", style: "margin-top:10px" },
+        h("div", { class: "sub-head" }, "Prior insurance"),
+        h("p", { class: "small muted", style: "margin:0 0 8px" },
+          "Coverage with another carrier before this quote. The website warns proof is needed for a discount; the filed rate has no such factor."),
+        h("div", { class: "grid" },
+          field("Status", sel(pi, "status", [["continuous", "Continuous (no lapse)"], ["lapsed", "Lapsed"], ["none", "None"], ["unknown", "Unknown"]])),
+          field("Proof available", sel(pi, "proof_available", [["true", "Yes"], ["false", "No"]], { blank: "Unknown", bool: true }),
+            "UW guide p.10: photos or proof of prior physical-damage coverage")));
+    })()));
+
+  // drivers
+  const dCard = h("div", { class: "card" }, h("h2", {}, "2. Drivers"),
+    h("p", { class: "lead" }, "Exactly one driver is the named insured. Driving record and student status change the driver factors."));
+  state.drivers.forEach((d, i) => dCard.append(driverBox(d, i)));
+  dCard.append(h("button", { class: "link", onclick: () => { state.drivers.push(blankDriver(false)); touch(); renderForm(); } }, "+ Add driver"));
+  col.append(dCard);
+
+  // vehicles
+  const vCard = h("div", { class: "card" }, h("h2", {}, "3. Vehicles and their coverages"),
+    h("p", { class: "lead" }, "Give a VIN, or year, make and model. Physical damage coverages (comprehensive, collision) are chosen per vehicle."));
+  state.vehicles.forEach((v, i) => vCard.append(vehicleBox(v, i)));
+  vCard.append(h("button", { class: "link", onclick: () => { state.vehicles.push(blankVehicle()); touch(); renderForm(); } }, "+ Add vehicle"));
+  col.append(vCard);
+
+  // policy coverages
+  const c = state.coverages;
+  col.append(h("div", { class: "card" },
+    h("h2", {}, "4. Policy coverages"),
+    h("p", { class: "lead" }, "These apply to every vehicle. Limits are in thousands of dollars (30/60/15 = $30,000 / $60,000 / $15,000)."),
+    h("div", { class: "grid" },
+      field("Liability (BI/PD)", sel(c, "bodily_injury_property_damage", BIPD)),
+      field("Uninsured motorist BI", sel(c, "uninsured_motorist_bodily_injury", ["30/60"], { blank: "None" })),
+      field("Medical payments", sel(c, "medical_payments", MED.map(m => [m, money(m).replace(".00", "")]), { blank: "None", num: true }))),
+    h("div", { class: "sub" },
+      h("div", { class: "sub-head" }, "Options"),
+      chk(state, "price_ranges", "When an input is missing, also price the plausible alternatives (price range)"),
+      chk(state, "allow_ineligible", "Allow ineligible risks (price a risk Safeway's underwriting guide would decline)"),
+      chk(state, "allow_backdated", "Allow a backdated effective date (more than 60 days ago)"),
+      h("div", { class: "grid", style: "margin-top:8px" },
+        field("Refuse below confidence", sel(state, "min_confidence", [["low", "Low"], ["medium", "Medium"], ["high", "High"]], { blank: "Never refuse" }),
+          "refuse the quote if any coverage is less certain than this")))));
+
+  col.append(h("div", { class: "card" },
+    h("div", { class: "actions" }, h("button", { class: "primary", id: "go", onclick: getQuote }, "Get quote"),
+      h("span", { id: "go-msg", class: "small muted", role: "status", "aria-live": "polite" })),
+    h("p", { class: "small muted", id: "privacy", style: "margin:8px 0 0" },
+      "Prices are computed locally. VIN decoding sends only the VIN to NHTSA (vPIC); nothing is sent to Safeway.")));
+  applyFieldErrors();
+}
+
+function driverBox(d, i) {
+  at(d, `drivers[${i}]`);
+  d.incidents.forEach((x, j) => at(x, `drivers[${i}].incidents[${j}]`));
+  const box = h("div", { class: "sub" },
+    h("div", { class: "sub-head" }, `Driver ${i + 1}${d.relation === "self" ? " · named insured" : ""}`,
+      state.drivers.length > 1 ? h("button", { class: "link danger", onclick: () => { state.drivers.splice(i, 1); touch(); renderForm(); } }, "Remove") : null),
+    h("div", { class: "grid" },
+      field("First name", inp(d, "first_name")),
+      field("Last name", inp(d, "last_name")),
+      field("Date of birth", inp(d, "date_of_birth", "date")),
+      field("Relationship", sel(d, "relation", RELATION)),
+      field("Marital status", sel(d, "marital_status", MARITAL)),
+      field("Years licensed", inp(d, "years_licensed", "number", { min: 0 }), "required"),
+      field("GPA", inp(d, "gpa", "number", { min: 0, max: 5, step: "0.1" }), "students licensed < 8 yrs; 3.0+ = Good Student"),
+      field("Good student (no GPA)", sel(d, "good_student", [["true", "Yes"], ["false", "No"]], { blank: "Unknown", bool: true }),
+        "the yes/no answer when the GPA is not known"),
+      field("Surcharge points", inp(d, "surcharge_points", "number", { min: 0 }), "optional: overrides incidents"),
+      field("Mature course date", inp(d, "mature_course_date", "date"), "age 55+ discount"),
+      (() => {
+        const el = sel(d, "sr22", [["no", "No"], ["yes", "Yes"], ["unknown", "Unknown"]]);
+        el.addEventListener("change", () => {
+          if (d.sr22 !== "yes") { delete d.sr22_form; }
+          touch(); renderForm();
+        });
+        return field("SR-22 filing", el, "a court- or DMV-ordered proof of insurance filing");
+      })(),
+      d.sr22 === "yes" ? field("Form type", sel(d, "sr22_form",
+        [["owner", "Owner's ($30)"], ["operator", "Operator's ($30)"], ["broad", "Broad Form ($60)"]],
+        { blank: "— required —" }), "required · UW guide p.8 filing fee") : null),
+    h("div", { style: "margin-top:8px" }, chk(d, "mvr_checked", "Driving record (MVR) checked: the incidents below are complete")));
+  const list = h("div", {});
+  d.incidents.forEach((x, j) => list.append(h("div", { class: "row", style: "margin-top:6px" },
+    field("Incident", sel(x, "kind", INCIDENT)),
+    field("Date", inp(x, "date", "date")),
+    x.kind && x.kind.startsWith("accident") ? field("At fault", atFault(x)) : null,
+    x.kind && x.kind.startsWith("accident") ? field("Amount paid", inp(x, "amount_paid", "number", { min: 0 })) : null,
+    h("label", { class: "f narrow" }, "Rated points", inp(x, "rated_points", "number", { min: 0 })),
+    h("button", { class: "link danger", onclick: () => { d.incidents.splice(j, 1); touch(); renderForm(); } }, "Remove"))));
+  box.append(list, h("button", { class: "link", onclick: () => { d.incidents.push({ kind: "minor", date: "" }); touch(); renderForm(); } }, "+ Add violation or accident"));
+  return box;
+}
+
+const DECODED = new WeakMap();
+
+function vehicleBox(v, i) {
+  v.cov = v.cov || {};
+  at(v, `vehicles[${i}]`);
+  at(v.cov, `coverages.vehicles[${i}]`);
+  const msg = h("div", {}, DECODED.get(v) || null);
+  const decodeBtn = h("button", { onclick: () => decodeVin(v, msg) }, "Decode VIN");
+  const sym = at(v.iso_symbol = v.iso_symbol || {}, `vehicles[${i}].iso_symbol`);
+  return h("div", { class: "sub" },
+    h("div", { class: "sub-head" }, `Vehicle ${i + 1}`,
+      state.vehicles.length > 1 ? h("button", { class: "link danger", onclick: () => { state.vehicles.splice(i, 1); touch(); renderForm(); } }, "Remove") : null),
+    h("div", { class: "row" }, field("VIN", inp(v, "vin", "text", { maxlength: 17, upper: true, placeholder: "17 characters", autocomplete: "off" })), decodeBtn),
+    msg,
+    h("div", { class: "grid", style: "margin-top:8px" },
+      field("Year", inp(v, "year", "number")),
+      field("Make", inp(v, "make")),
+      field("Model", inp(v, "model")),
+      field("Use", sel(v, "use", USE)),
+      field("Annual miles", inp(v, "annual_miles", "number", { min: 0 })),
+      field("One-way miles", inp(v, "one_way_miles", "number", { min: 0 }), "not rated"),
+      field("Anti-theft", sel(v, "anti_theft", ANTI)),
+      field("ISO symbol: comp", inp(sym, "comp", "number", { min: 1, max: 99 }), "optional"),
+      field("ISO symbol: coll", inp(sym, "coll", "number", { min: 1, max: 99 }), "optional"),
+      field("Cost new ($)", inp(v, "cost_new", "number", { min: 0 }), "used when no symbol")),
+    h("div", { class: "row", style: "margin-top:8px" }, chk(v, "salvaged", "Salvaged title"), chk(v, "modified", "Custom modified")),
+    h("div", { class: "grid", style: "margin-top:10px" },
+      field("Comprehensive", sel(v.cov, "comprehensive_deductible", DEDS.map(d => [d, money(d).replace(".00", "") + " deductible"]), { blank: "None", num: true })),
+      field("Collision", sel(v.cov, "collision_deductible", DEDS.map(d => [d, money(d).replace(".00", "") + " deductible"]), { blank: "None", num: true })),
+      field("Rental", sel(v.cov, "rental_daily", RENTAL.map(r => [r, `$${r}/day`]), { blank: "None", num: true }))),
+    h("div", { class: "row", style: "margin-top:8px" },
+      chk(v.cov, "cdw", "Collision deductible waiver (needs collision)"),
+      chk(v.cov, "umpd", "Uninsured motorist property damage (without collision)")));
+}
+
+async function decodeVin(v, msg) {
+  msg.replaceChildren(h("div", { class: "decoded" }, h("span", { class: "spinner" }), " decoding with NHTSA…"));
+  if (!v.vin) { msg.replaceChildren(h("div", { class: "decoded err" }, "Enter a VIN first.")); return; }
+  try {
+    const r = await fetch(`/v1/vehicles/decode/${encodeURIComponent(v.vin)}?effective=${state.effective_date || ""}`);
+    const j = await r.json();
+    if (!r.ok) { msg.replaceChildren(h("div", { class: "decoded err", role: "alert" }, (j.error && j.error.message) || "Could not decode this VIN.")); return; }
+    v.year = j.year; v.make = j.make; v.model = j.model; if (j.trim) v.trim = j.trim;
+    touch();
+    DECODED.set(v, h("div", { class: "decoded" },
+      `${j.year} ${j.make} ${j.model}${j.trim ? " " + j.trim : ""}${j.body ? " · " + j.body : ""} — from ${j.source}. `,
+      j.iso_symbol ? `ISO symbol comp ${j.iso_symbol.comp} / coll ${j.iso_symbol.coll} from ${j.iso_symbol.source}.`
+                   : "No licensed ISO symbol source is configured, so the engine will use a symbol observed on Safeway's site for this model, or the filed cost table.",
+      (j.symbol_errors || []).length ? ` Symbol source errors: ${j.symbol_errors.join("; ")}` : ""));
+    renderForm();
+  } catch (e) {
+    msg.replaceChildren(h("div", { class: "decoded err" }, "VIN service unreachable: " + e.message));
+  }
+}
+
+function loadExample(x) { loadedExample = x; state = fromRequest(x.request); dirty = false; FIELD_ERRORS = []; renderForm(); renderSteps(null); }
+
+// ---------- quoting ----------
+async function getQuote() {
+  const req = toRequest();
+  const btn = $("go"), m = $("go-msg");
+  btn.disabled = true; m.replaceChildren(h("span", { class: "spinner" }), " pricing…");
+  try {
+    const r = await fetch("/v1/quote?include_trace=true", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(req) });
+    const j = await r.json();
+    last = { req, resp: j, status: r.status };
+    FIELD_ERRORS = (!r.ok && j.error && j.error.fields) || [];
+    applyFieldErrors();
+    renderSteps(last);
+    m.textContent = r.ok ? `Priced (request ${j.request_id}).`
+      : FIELD_ERRORS.length ? `Not priced: ${ERROR_TITLES[j.error.code] || j.error.code}. The inputs to fix are marked in red.`
+      : `Not priced: ${(j.error && ERROR_TITLES[j.error.code]) || "error"}. See the details on the right.`;
+  } catch (e) {
+    m.textContent = "Service unreachable: " + e.message;
+  } finally { btn.disabled = false; }
+}
+
+// ---------- process view ----------
+const STEPS = [
+  ["inputs", "Check the inputs", "Every field is validated against the filed options (limits, deductibles, VIN check digit). Missing fields are refused, assumed or priced as a range, per the field policy."],
+  ["vehicles", "Identify each vehicle", "A VIN is decoded (NHTSA). The ISO symbol comes from you, a licensed source (Verisk), a symbol observed on Safeway's site, or the filed cost table, in that order."],
+  ["filing", "Pick the filing in force", "The effective date selects the approved rate filing and underwriting guide from the California Department of Insurance (SERFF)."],
+  ["drivers", "Assess the drivers", "Surcharge points and Good Driver status come from the driving record; drivers are then assigned to vehicles by the underwriting guide's rules."],
+  ["coverages", "Price each coverage", "Each coverage on each vehicle follows the filed worksheet (manual p.123): base rate × territory × discounts × limit × model year, then vehicle and driver factors."],
+  ["fees", "Add policy fees", "Policy fee and the fraud assessment, from the underwriting guide."],
+  ["uncertain", "Flag what is uncertain", "Assumptions the engine made, inputs that could change the price, warnings and the confidence of each coverage."],
+  ["price", "Final price", "Total premium plus fees for the term, and the range of prices if inputs were missing."],
+];
+
+function stepEl(n, key, status, body) {
+  const [, title, what] = STEPS.find(s => s[0] === key);
+  const icon = { ok: "✓", warn: "!", bad: "✕" }[status] || n;
+  return h("li", { class: `step ${status || "idle"}`, id: `step-${key}` }, h("div", { class: "badge", "aria-hidden": "true" }, icon),
+    h("h3", {}, `${n}. ${title}`), h("p", { class: "what" }, what), body ? h("div", { class: "body" }, body) : null);
+}
+
+function renderSteps(run) {
+  const ol = $("steps");
+  ol.replaceChildren();
+  $("raw-card").hidden = !run;
+  if (!run) {
+    renderSummary(null);
+    $("result-title").textContent = "How a quote is built";
+    $("result-lead").textContent = "Fill in the form (or load an example) and press Get quote. Each step below then shows what the engine did, which rule or manual page it used, and anything it had to assume.";
+    STEPS.forEach(([key], i) => ol.append(stepEl(i + 1, key, null, null)));
+    return;
+  }
+  $("raw-req").textContent = JSON.stringify(run.req, null, 2);
+  $("raw-resp").textContent = JSON.stringify(run.resp, null, 2);
+  const { resp, status } = run;
+
+  if (status !== 200) {
+    renderSummary(null);
+    const e = resp.error || { code: "internal_error", message: `HTTP ${status}`, fields: [], details: {} };
+    const fields = e.fields || [];
+    $("result-title").textContent = ERROR_TITLES[e.code] ? `Not priced: ${ERROR_TITLES[e.code]}` : `Not priced (HTTP ${status})`;
+    $("result-lead").textContent = "The engine refuses rather than guess. Nothing was priced; the reason and the inputs to fix are below.";
+    const inputProblem = ["invalid_input", "unsupported_option", "invalid_vin"].includes(e.code);
+    ol.append(stepEl(1, "inputs", inputProblem ? "bad" : "ok", inputProblem
+      ? [h("div", { class: "note bad", role: "alert" }, `${fields.length} problem${fields.length === 1 ? "" : "s"} found (also marked next to each input):`),
+         h("ul", { class: "plain" }, fields.map(f => h("li", {}, h("b", {}, pathLabel(f.path)), ": ", f.message)))]
+      : h("div", {}, "The inputs have the right shape.")));
+    if (!inputProblem) {
+      const body = [];
+      if (e.code === "ineligible") body.push(declineBanner(e.details.eligibility.reasons, true));
+      else body.push(h("div", { class: "note bad", role: "alert" }, e.message));
+      if (e.code === "below_min_confidence") {
+        body.push(h("div", {}, h("b", { class: "small" }, `Coverages below “${e.details.min_confidence}”`),
+          h("ul", { class: "plain small" }, Object.entries(e.details.below).map(([k, c]) => h("li", {}, `${k}: ${c.level}, because ${c.because.join("; ")}`)))));
+      }
+      if (fields.length && e.code !== "ineligible")
+        body.push(h("ul", { class: "plain small" }, fields.map(f => h("li", {}, h("b", {}, pathLabel(f.path)), ": ", f.message))));
+      body.push(h("p", { class: "small muted" }, `Error code ${e.code} · request ${resp.request_id || "?"}`), fieldPolicy());
+      ol.append(h("li", { class: "step bad" }, h("div", { class: "badge", "aria-hidden": "true" }, "✕"), h("h3", {}, "Stopped: quote refused"), body));
+    }
+    return;
+  }
+  renderSummary(resp);
+
+  $("result-title").textContent = `Quote ${money(resp.summary.total)} for ${resp.summary.term_months} months`;
+  $("result-lead").textContent = "Here is every step the engine took. Open the details to see each factor and the manual page it comes from.";
+  const trace = resp.trace || [];
+  const s = resp.summary;
+
+  // 1 inputs
+  ol.append(stepEl(1, "inputs", "ok", [
+    h("div", {}, `${run.req.drivers.length} driver${run.req.drivers.length > 1 ? "s" : ""} and ${run.req.vehicles.length} vehicle${run.req.vehicles.length > 1 ? "s" : ""} passed validation.`),
+    fieldPolicy()]));
+
+  // 2 vehicles
+  const symAssume = resp.assumptions.filter(a => /\.symbol$/.test(a.field));
+  const anyFallback = resp.vehicle_sources.some(v => /fallback/.test(v.symbol));
+  ol.append(stepEl(2, "vehicles", anyFallback ? "warn" : "ok", [
+    tbl({}, h("tr", {}, h("th", {}, "Vehicle"), h("th", {}, "Identified from"), h("th", {}, "ISO symbol from")),
+      resp.vehicle_sources.map((v, i) => {
+        const rv = run.req.vehicles[i] || {};
+        const name = [rv.year, rv.make, rv.model].filter(Boolean).join(" ") || rv.vin || v.vehicle;
+        return h("tr", {}, h("td", {}, `${v.vehicle}: ${name}`), h("td", {}, identityText(v.identity)), h("td", {}, symbolText(v.symbol)));
+      })),
+    symAssume.map(a => h("div", { class: "note warn small" }, `${a.field.split(".")[0]}: assumed ${a.assumed}. ${a.why}`))]));
+
+  // 3 filing
+  const f = resp.filing;
+  ol.append(stepEl(3, "filing", "ok", [
+    h("div", {}, "Rates: filing ", h("b", {}, f.rate_filing), ` (effective ${f.effective}; ${f.status}).`),
+    h("div", {}, "Rules: ", h("b", {}, f.class_plan), ` (${f.class_plan_status}).`),
+    h("details", {}, h("summary", {}, "Other Safeway filings and why they are not used"),
+      tbl({}, Object.entries(f.excluded_filings).map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", {}, v)))))]));
+
+  // 4 drivers
+  const drvRows = trace.filter(t => t.scope !== "policy" && !t.scope.startsWith("vehicle "));
+  const byDriver = groupBy(drvRows, t => t.scope);
+  const elig = s.eligibility || [];
+  const eligOk = resp.eligibility.eligible;
+  ol.append(stepEl(4, "drivers", eligOk ? "ok" : "bad", [
+    tbl({}, h("tr", {}, h("th", {}, "Driver"), h("th", {}, "Finding"), h("th", {}, "Rule")),
+      [...byDriver].flatMap(([who, rows]) => rows.map((t, k) => h("tr", {}, h("td", {}, k ? "" : who),
+        h("td", {}, `${pretty(t.coverage).toLowerCase()}: ${t.step} ${t.op} ${t.value}`), h("td", { class: "src" }, t.source))))),
+    h("div", { style: "margin-top:8px" }, h("b", {}, "Driver assignment"),
+      h("ul", { class: "plain" }, Object.entries(s.driver_assignment).map(([veh, who]) => h("li", {}, `${veh} → ${who}`)))),
+    worksheetDetails("How drivers were assigned", trace.filter(t => t.coverage === "ASSIGN")),
+    (s.unrated_drivers || []).length ? h("div", { class: "note warn" }, "Not rated: " + s.unrated_drivers.join(", ")) : null,
+    eligOk ? h("div", { class: "note ok" }, h("b", {}, "Underwriting acceptability: "), elig.join("; "))
+           : declineBanner(resp.eligibility.reasons, false, false)]));
+
+  // 5 coverages
+  const vehRows = trace.filter(t => t.scope.startsWith("vehicle ") && t.coverage !== "ASSIGN");
+  const byVeh = groupBy(vehRows, t => t.scope);
+  const covBody = [h("p", { class: "small muted", style: "margin:0" }, "Click a coverage to see every factor, the running result and its source in the filing.")];
+  for (const [veh, rows] of byVeh) {
+    const table = h("table", {}, h("tr", {}, h("th", {}, veh), h("th", { class: "num" }, "Premium")));
+    let sub = 0;
+    for (const [cov, crow] of groupBy(rows, t => t.coverage)) {
+      const res = [...crow].reverse().find(t => t.result !== null && t.result !== undefined);
+      const prem = res ? Number(res.result) : 0;
+      sub += prem;
+      const tr = h("tr", { class: "cov", tabindex: 0 }, h("td", {}, COV[cov] || cov), h("td", { class: "num" }, money(prem)));
+      const detail = h("tr", { hidden: true }, h("td", { colspan: 2 }, worksheet(crow)));
+      const toggle = () => { detail.hidden = !detail.hidden; tr.classList.toggle("open", !detail.hidden); };
+      tr.addEventListener("click", toggle);
+      tr.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+      table.append(tr, detail);
+    }
+    table.append(h("tr", { class: "subtotal" }, h("td", {}, `${veh} subtotal`), h("td", { class: "num" }, money(sub))));
+    covBody.push(h("div", { class: "scroll" }, table));
+  }
+  ol.append(stepEl(5, "coverages", "ok", covBody));
+
+  // 6 fees
+  const fees = trace.filter(t => t.coverage === "FEES");
+  ol.append(stepEl(6, "fees", "ok", [
+    tbl({}, fees.map(t => h("tr", {}, h("td", {}, t.step), h("td", { class: "num" }, money(t.value)), h("td", { class: "src" }, t.source))),
+      h("tr", { class: "subtotal" }, h("td", {}, "Total fees"), h("td", { class: "num" }, money(s.total_fees)), h("td", {})))]));
+
+  // 7 uncertain
+  const rvp = (resp.requested_vs_priced || []).filter(x => !/priced exactly as requested/.test(x.status || ""));
+  const conf = Object.entries(s.confidence || {});
+  const uncertain = resp.assumptions.length || resp.warnings.length || rvp.length || conf.some(([, c]) => c.level !== "high");
+  ol.append(stepEl(7, "uncertain", uncertain ? "warn" : "ok", [
+    h("div", {}, h("b", { class: "small" }, "Confidence by coverage"),
+      h("div", { class: "chips" }, conf.map(([k, c]) => h("span", { class: `chip ${c.level}`, title: c.because.join("; ") }, `${k}: ${c.level}`))),
+      conf.some(([, c]) => c.because.length) ? tbl({ class: "conf" }, h("tr", {}, h("th", {}, "Coverage"), h("th", { class: "lvl" }, "Level"), h("th", {}, "Because")),
+        conf.filter(([, c]) => c.because.length).map(([k, c]) => h("tr", {}, h("td", {}, k), h("td", { class: "lvl" }, c.level), h("td", { class: "cause" }, c.because.join("; "))))) : null),
+    resp.assumptions.length ? h("div", {}, h("b", { class: "small" }, "Assumptions"),
+      tbl({}, h("tr", {}, h("th", {}, "Field"), h("th", {}, "Assumed"), h("th", {}, "Why")),
+        resp.assumptions.map(a => h("tr", {}, h("td", {}, a.field), h("td", {}, String(a.assumed)), h("td", {}, a.why))))) : null,
+    rvp.length ? h("div", { class: "note warn", id: "rvp-banner" }, "Priced differently from requested:",
+      h("ul", { class: "rvp" }, rvp.map(rvpLine))) : null,
+    resp.missing_inputs_that_could_change_price.length ? h("div", {}, h("b", { class: "small" }, "Inputs that could still change the price"),
+      h("ul", { class: "plain small" }, resp.missing_inputs_that_could_change_price.map(x => h("li", {}, x.input,
+        h("span", { class: "muted" }, ` (affects ${x.affects.join(", ")})`))))) : null,
+    resp.warnings.length ? h("div", {}, h("b", { class: "small" }, "Warnings"),
+      h("ul", { class: "plain small" }, resp.warnings.map(x => h("li", {}, x)))) : null]));
+
+  // 8 price
+  const priceBody = [
+    h("div", { class: "total" }, h("span", { class: "big" }, money(s.total)),
+      h("span", {}, `${money(s.total_premium)} premium + ${money(s.total_fees)} fees, ${s.term_months}-month term`)),
+    tbl({}, h("tr", {}, h("th", {}, "Policy line"), h("th", { class: "num" }, "Premium")),
+      Object.entries(s.lines).map(([k, v]) => h("tr", {}, h("td", {}, k), h("td", { class: "num" }, money(v)))),
+      h("tr", { class: "subtotal" }, h("td", {}, "Total premium"), h("td", { class: "num" }, money(s.total_premium))))];
+  if (resp.price_range) {
+    priceBody.push(h("div", { class: "note warn" }, h("b", {}, `Could range from ${money(resp.price_range.low)} to ${money(resp.price_range.high)}`),
+      " (totals with fees) because some inputs were missing:"),
+      tbl({}, h("tr", {}, h("th", {}, "Missing input"), h("th", {}, "Scenario"), h("th", { class: "num" }, "Total")),
+        resp.ranges.flatMap(r => r.scenarios.map((sc, k) => h("tr", {}, h("td", {}, k ? "" : r.why), h("td", {}, sc.label), h("td", { class: "num" }, money(sc.total)))))));
+  }
+  if (loadedExample && !dirty) {
+    const sp = loadedExample.site_price;
+    const same = Number(sp.total_premium) === Number(s.total_premium) && Number(sp.total_fees) === Number(s.total_fees);
+    priceBody.push(h("div", { class: `note ${same ? "ok" : "bad"}` },
+      `Safeway's live website charged ${money(sp.total_premium)} + ${money(sp.total_fees)} fees for this quote on ${sp.observed}: `,
+      h("b", {}, same ? "the engine matches to the cent." : "the engine differs.")));
+  }
+  priceBody.push(h("p", { class: "small muted" }, `Engine ${resp.engine.version} · API ${resp.api_version} · request ${resp.request_id} (the same inputs always give the same id).`));
+  ol.append(stepEl(8, "price", resp.price_range ? "warn" : "ok", priceBody));
+}
+
+function worksheet(rows) {
+  return tbl({}, h("tr", {}, h("th", {}, "Step"), h("th", { class: "num" }, "Factor"), h("th", { class: "num" }, "Running result"), h("th", {}, "Source")),
+    rows.map(t => h("tr", {}, h("td", {}, t.step), h("td", { class: "num" }, factorText(t)),
+      h("td", { class: "num" }, t.result === null || t.result === undefined ? "" : h("b", {}, t.result)), h("td", { class: "src" }, t.source))));
+}
+function fieldPolicy() {
+  const fp = VERSION && VERSION.field_policy;
+  if (!fp) return null;
+  return h("details", {}, h("summary", {}, "What happens when an input is missing (field policy)"),
+    [["refuse", "Refused"], ["assume", "Assumed (and listed in step 7)"], ["range", "Priced as a range (step 8)"]].map(([k, t]) =>
+      h("div", {}, h("b", { class: "small" }, t), h("ul", { class: "plain small" }, fp[k].map(x => h("li", {}, x))))));
+}
+function factorText(t) {
+  const v = String(t.value ?? "").replace(/ x /g, " × ");
+  if (t.op === "+" && v.startsWith("-")) return `− ${v.slice(1)}`;
+  return `${t.op === "x" ? "×" : t.op} ${v}`;
+}
+function worksheetDetails(title, rows) { return rows.length ? h("details", {}, h("summary", {}, title), worksheet(rows)) : null; }
+function groupBy(arr, fn) { const m = new Map(); for (const x of arr) { const k = fn(x); if (!m.has(k)) m.set(k, []); m.get(k).push(x); } return m; }
+function identityText(s) { return s === "caller" ? "the year, make and model entered" : /NHTSA/.test(s) ? "VIN decoded by NHTSA (free U.S. government database)" : s; }
+function symbolText(s) {
+  if (s === "caller ISO symbol") return "the ISO symbol entered";
+  if (/fallback/.test(s)) return "none supplied: symbol observed on Safeway's site for this model, else the filed cost table";
+  return s;
+}
+// "drivers[0].incidents[1].date" -> "Driver 1 › Incident 2 › date"
+function pathLabel(path) {
+  const out = [];
+  for (const part of String(path).split(".")) {
+    const m = part.match(/^(\w+)\[(\d+)\]$/);
+    if (m && ["drivers", "vehicles", "incidents"].includes(m[1])) out.push({ drivers: "Driver", vehicles: "Vehicle", incidents: "Incident" }[m[1]] + " " + (Number(m[2]) + 1));
+    else if (part === "coverages") out.push("Coverages");
+    else if (part !== "iso_symbol" || out.length === 0) out.push(LABELS[part] || pretty(part));
+  }
+  const s = out.join(" › ") || "Request";
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+const ERROR_TITLES = {
+  invalid_input: "some inputs need fixing", unsupported_option: "an option Safeway does not offer",
+  territory_not_found: "ZIP outside the filed territories", filing_not_transcribed: "the filing for that date is not transcribed",
+  no_filing_in_force: "no filing in force on that date", ineligible: "Safeway's underwriting guide would decline this risk",
+  below_min_confidence: "less certain than your minimum confidence", invalid_vin: "invalid VIN",
+  vin_decode_unavailable: "VIN could not be decoded", symbol_unavailable: "no ISO symbol for comprehensive/collision",
+  vehicle_not_listed: "vehicle not in the filed vehicle list", internal_error: "unexpected error",
+};
+
+function declineBanner(reasons, refused, alert = true) {
+  return h("div", { class: "decline", role: alert ? "alert" : null },
+    h("h3", {}, "Safeway's underwriting guide would decline this risk"),
+    h("ul", { class: "plain" }, reasons.map(r => h("li", {}, r.rule, h("span", { class: "small" }, ` — ${r.source}`)))),
+    h("div", { class: "small" }, refused
+      ? "Nothing was priced. Tick “Allow ineligible risks” under Options to see the filed-rate premium anyway."
+      : "The price below is the filed rate, shown because “Allow ineligible risks” is ticked; Safeway may decline the policy."));
+}
+
+function lowestConfidence(conf) {
+  const rank = { low: 0, medium: 1, high: 2 };
+  const entries = Object.entries(conf || {});
+  if (!entries.length) return null;
+  const min = Math.min(...entries.map(([, c]) => rank[c.level]));
+  const level = Object.keys(rank).find(k => rank[k] === min);
+  const causes = [...new Set(entries.filter(([, c]) => c.level === level).flatMap(([, c]) => c.because))];
+  return { level, keys: entries.filter(([, c]) => c.level === level).map(([k]) => k), causes };
+}
+
+function formatCoverageValue(coverage, value) {
+  if (value == null || value === "" || value === "NO" || value === "NONE") return "none";
+  if (value === "YES") return "included";
+  const s = String(value);
+  if (/^\d+\/\d+(\/\d+)?$/.test(s)) return s.split("/").map(p => `$${Number(p)}k`).join("/");
+  const n = Number(s);
+  if (!Number.isFinite(n)) return s;
+  const dollars = "$" + n.toLocaleString("en-US");
+  if (coverage === "RENTAL") return `${dollars}/day`;
+  if (coverage === "COMP" || coverage === "COLL") return `${dollars} deductible`;
+  return `${dollars} limit`;
+}
+
+function rvpLine(x) {
+  if (!x.coverage) return h("li", {}, x.status || JSON.stringify(x));
+  return h("li", {}, `${x.vehicle ? `Vehicle ${x.vehicle}` : "Policy"}: ${x.coverage} `, h("b", {}, x.status),
+    x.why ? ` - ${x.why}` : "",
+    "requested" in x ? h("span", { class: "muted" },
+      ` (requested: ${formatCoverageValue(x.coverage, x.requested)} · priced: ${formatCoverageValue(x.coverage, x.priced)})`) : null);
+}
+
+function shortCause(lc, max = 60) {
+  if (lc.level === "high" && !lc.causes.length) return "";
+  const more = lc.causes.length > 1 ? ` (+${lc.causes.length - 1} more)` : "";
+  const base = lc.causes.length ? lc.causes[0] : lc.keys.join(", ");
+  const room = max - more.length;
+  if (base.length <= room) return base + more;
+  const cut = base.slice(0, room - 1);
+  return cut.slice(0, cut.lastIndexOf(" ") > room / 2 ? cut.lastIndexOf(" ") : cut.length).replace(/[;,:]$/, "") + "…" + more;
+}
+
+function freshnessBadge(f) {
+  if (!f) return null;
+  return f.status === "current"
+    ? h("span", { class: "pill ok", id: "sticky-filing", title: f.message }, "Filing current")
+    : h("span", { class: "pill warn", id: "sticky-filing", title: f.message }, `Filing unverified - catalog checked ${f.catalog_checked}`);
+}
+
+function renderSummary(resp) {
+  const box = $("summary");
+  if (!resp) { box.hidden = true; box.replaceChildren(); return; }
+  const s = resp.summary, lc = lowestConfidence(s.confidence);
+  const parts = [];
+  if (!resp.eligibility.eligible) parts.push(declineBanner(resp.eligibility.reasons, false));
+  parts.push(h("div", { class: "total" },
+    h("span", { class: "big", id: "sticky-total" }, money(s.total)),
+    h("span", {}, `${money(s.total_premium)} premium + ${money(s.total_fees)} fees · ${s.term_months}-month term`)));
+  const status = [
+    h("span", { id: "sticky-eligibility", title: resp.eligibility.eligible ? "Eligible under the underwriting guide" : "" },
+      resp.eligibility.eligible ? "✓ Eligible" : "✕ Would be declined"),
+    freshnessBadge(resp.filing_freshness)];
+  if (loadedExample && !dirty) {
+    const sp = loadedExample.site_price;
+    const site = Number(sp.total_premium) + Number(sp.total_fees);
+    const diff = Number(s.total) - site;
+    status.push(h("span", { id: "sticky-site", class: Math.abs(diff) < 0.005 ? "" : "bad" },
+      Math.abs(diff) < 0.005 ? `✓ Matches Safeway's site on ${sp.observed}`
+        : `Differs from Safeway's site (${money(site)} on ${sp.observed}) by ${diff > 0 ? "+" : "−"}${money(Math.abs(diff))}`));
+  }
+  parts.push(h("div", { class: "srow" }, status));
+  if (lc) {
+    if (lc.level === "high") {
+      parts.push(h("div", { class: "srow" },
+        h("span", { id: "sticky-confidence" }, "All coverages: high confidence")));
+    } else {
+      const cause = shortCause(lc);
+      parts.push(h("div", { class: "srow" },
+        h("span", { id: "sticky-confidence", title: lc.causes.join("; ") }, `Lowest confidence: ${lc.level}`,
+          cause ? [" - ", h("span", { id: "sticky-cause" }, cause)] : null),
+        h("a", { href: "#step-uncertain", id: "sticky-why" }, "why")));
+    }
+  }
+  if (resp.price_range) parts.push(h("div", { class: "srow" }, h("span", {}, `Range ${money(resp.price_range.low)} – ${money(resp.price_range.high)}`)));
+  box.replaceChildren(...parts);
+  box.hidden = false;
+}
+
+// ---------- raw data actions ----------
+$("dl-json").addEventListener("click", () => {
+  if (!last) return;
+  const a = h("a", { href: URL.createObjectURL(new Blob([JSON.stringify(last.resp, null, 2)], { type: "application/json" })), download: `quote-${last.resp.request_id || "result"}.json` });
+  a.click();
+});
+$("copy-curl").addEventListener("click", async () => {
+  if (!last) return;
+  const cmd = `curl -s -X POST '${location.origin}/v1/quote' -H 'content-type: application/json' -d '${JSON.stringify(last.req).replace(/'/g, "'\\''")}'`;
+  try { await navigator.clipboard.writeText(cmd); $("copy-msg").textContent = "Copied."; } catch { $("copy-msg").textContent = "Copy failed; use the Request section below."; }
+});
+
+// ---------- boot ----------
+(async function boot() {
+  state = blankState();
+  try {
+    const [v, ex] = await Promise.all([fetch("/v1/version").then(r => r.json()), fetch("/v1/examples").then(r => r.json())]);
+    VERSION = v; EXAMPLES = ex;
+    const cur = v.rate_sets.find(r => r.transcribed) || {};
+    $("facts").replaceChildren(
+      h("span", {}, `engine ${v.engine.version}`),
+      h("span", {}, `rates ${cur.rate_filing || "?"} (eff. ${cur.effective || "?"})`),
+      v.engine.live_site_match ? h("span", {}, `matches Safeway's live site on ${v.engine.live_site_match} observed prices`) : null,
+      v.engine.walk_match ? h("span", {}, `historic walks: ${v.engine.walk_match.anchors_exact} anchors exact`) : null,
+      h("span", {}, v.symbol_vendor_configured ? "licensed ISO symbols: on" : "licensed ISO symbols: not configured"),
+      v.filing_catalog && v.filing_catalog.stale
+        ? h("span", { class: "stale", id: "catalog-stale", role: "alert", title: v.filing_catalog.message },
+            `filing list last checked ${v.filing_catalog.age_days} days ago (${v.filing_catalog.refreshed})`) : null);
+  } catch (e) {
+    $("facts").replaceChildren(h("span", {}, "engine information unavailable: " + e.message));
+  }
+  renderForm();
+  renderSteps(null);
+})();
+</script>
+</body>
+</html>

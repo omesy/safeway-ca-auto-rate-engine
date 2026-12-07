@@ -1,0 +1,1630 @@
+{
+ "observations": [
+  {
+   "name": "anchor: BIPD 30/60/15 only",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "BICoverage=$100,000/$300,000/$50,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "MPCoverage=$1,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "UMCoverage=$30,000/$60,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0CPCoverage=$500 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0CLCoverage=$500 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CPCoverage=$500 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CLCoverage=$500 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0CWCoverage=YES",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CWCoverage=YES",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0UDCoverage=YES",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0RTCoverage=$30 / 30 DAYS",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1RTCoverage=$50 / 30 DAYS",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CWCoverage=NO",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CPCoverage=$100 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CLCoverage=$1,000 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle1CLCoverage=$2,000 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0CLCoverage=$250 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Vehicle0CPCoverage=$2,000 Deductible",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "umpd: Vehicle1CLCoverage=NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "umpd: Vehicle1UDCoverage=YES",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "umpd: Vehicle1CPCoverage=NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "umpd: Vehicle0CPCoverage=NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "umpd: settled after UMPD sweep",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "full coverage base",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "mature driver course 06/15/2025",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "mature driver, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "self-reported accident count (not rated online)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "self-reported accident count, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "speeding 22350 on 03/15/2026 (site: rated points 1, DMV points 1)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "two speeding 22350 (03/15/2026, 08/01/2025): points 2, Good Driver lost on both vehicles",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "41.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "speeding + code 1 'ACCIDENT - NO BODILY INJURY' 08/01/2025 (site: rated 1, DMV 0; total points 2, GD kept)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "speeding + code 2 'AT FAULT ACCIDENT' 08/01/2025 (site: rated 2, DMV 0; total points 3, GD kept)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Prius anti-theft LOJACK (site: Anti-Theft Discount)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Prius salvaged (site: Salvaged Vehicle Surcharge)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "Prius modified (site: Modified Vehicle Surcharge, accepted for a Good Driver)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "F-150 (excess vehicle) pleasure use",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "F-150 (excess vehicle) artisan use",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "vehicle 2: artisan use is rated at the filed factor but needs underwriting review (UW guide p.12)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "F-150 (excess vehicle) business use (site prices and accepts it)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "33.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "vehicle 2: business use is listed under 'Unacceptable Vehicles' with the note 'Some business use may qualify' (UW guide p.2) - refer to underwriting; the online quote prices it",
+    "vehicle 2: business use is rated at the filed factor but needs underwriting review (UW guide p.12)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "+ 2008 Civic LX (site symbols 13/13, pre-2011 table; second excess vehicle), no physical damage",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "34.64",
+    "34.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "+ Civic comp $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "34.64",
+    "34.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "+ Civic comp/coll $500 (18 model years old, Good Driver: acceptable)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "34.64",
+    "34.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "+ Civic comp/coll $500, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "34.64",
+    "34.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "+ daughter 19, single, licensed 2 yrs, not good student (3 vehicles, 2 drivers)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "risk fails the underwriting guide's acceptability rules; the premium is the filed rate but Safeway may decline the policy (see eligibility)"
+   ],
+   "eligibility": [
+    "vehicle 3: unacceptable vehicle - 18 model years old with collision, value not supplied (allowed only if worth $2,500+ or Good Driver) (UW guide p.2 'Unacceptable Vehicles')"
+   ]
+  },
+  {
+   "name": "+ daughter marked Good Student",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "risk fails the underwriting guide's acceptability rules; the premium is the filed rate but Safeway may decline the policy (see eligibility)"
+   ],
+   "eligibility": [
+    "vehicle 3: unacceptable vehicle - 18 model years old with collision, value not supplied (allowed only if worth $2,500+ or Good Driver) (UW guide p.2 'Unacceptable Vehicles')"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + default coverages",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + BIPD 100/300/50",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + MED $1,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + UMBI 30/60",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + Prius comp $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + Prius coll $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + F-150 comp $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + F-150 coll $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: + Civic comp $500 (accepted without collision)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "vehicle 3: 18 model years old with comprehensive and no value supplied - the online quote prices it, but UW guide p.2 allows physical damage only if worth $2,500+ or Good Driver"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: full coverage, CDW on Prius/F-150, Civic comp (site adds UMPD to the Civic)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed",
+    "vehicle 3: 18 model years old with comprehensive and no value supplied - the online quote prices it, but UW guide p.2 allows physical damage only if worth $2,500+ or Good Driver"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: full coverage, Civic liability only (site adds UMPD to the Civic)",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "fresh 2-driver: daughter marked Good Student, Civic liability only",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "42.64",
+    "42.64"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Child)",
+    "vehicle 2": "Testa Walkeleven (Self)",
+    "vehicle 3": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, not good student, MED NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, not good student, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, not good student, MED $1,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, not good student, MED $2,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, Good Student, MED NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, Good Student, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, Good Student, MED $1,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius only, Good Student, MED $2,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "40.88",
+    "40.88"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius + F-150 (excess), Good Student, MED NONE",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "41.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius + F-150 (excess), Good Student, MED $500",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "41.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius + F-150 (excess), Good Student, MED $1,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "41.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "daughter only, Prius + F-150 (excess), Good Student, MED $2,000",
+   "ok": true,
+   "diffs": {},
+   "engine_only": {},
+   "fees": [
+    "41.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testb Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  }
+ ],
+ "eligibility": [
+  {
+   "name": "speeding + DUI 23152 08/01/2025 (site: rated 6, DMV 2; 'Driver 1 is an unacceptable driver', no price)",
+   "ok": true,
+   "site_refused": true,
+   "engine_eligibility": [
+    "Testa Walkeleven (Self): unacceptable driver - major conviction in the last 3 years (UW guide p.2 'Unacceptable Drivers')"
+   ]
+  },
+  {
+   "name": "Prius modified, Good Driver (site priced it)",
+   "ok": true,
+   "site_refused": false,
+   "engine_eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "F-150 business use (site priced it, no unacceptable-vehicle issue)",
+   "ok": true,
+   "site_refused": false,
+   "engine_eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "2008 Civic collision, insured only (Good Driver; site priced it)",
+   "ok": true,
+   "site_refused": false,
+   "engine_eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  },
+  {
+   "name": "2008 Civic collision with the daughter added (excess vehicle not Good Driver; site: 'unable to offer Physical Damage Coverage for this category of vehicle')",
+   "ok": true,
+   "site_refused": true,
+   "engine_eligibility": [
+    "vehicle 3: unacceptable vehicle - 18 model years old with collision, value not supplied (allowed only if worth $2,500+ or Good Driver) (UW guide p.2 'Unacceptable Vehicles')"
+   ]
+  },
+  {
+   "name": "2008 Civic comprehensive only with the daughter added (site priced it)",
+   "ok": true,
+   "site_refused": false,
+   "engine_eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  }
+ ],
+ "filed_schedule_gaps": [
+  {
+   "name": "speeding + PD accident at the p.8 schedule (3 points, 1 DMV point)",
+   "ok": false,
+   "diffs": {
+    "Total Premium": [
+     "2391.00",
+     "3965.00"
+    ]
+   },
+   "engine_only": {},
+   "fees": [
+    "33.76",
+    "41.76"
+   ],
+   "assignment": {
+    "vehicle 1": "Testa Walkeleven (Self)",
+    "vehicle 2": "Excess vehicle (no assigned driver)"
+   },
+   "warnings": [
+    "CDW priced per the filed worksheet (base to thousandths), which the live site matches at every deductible (walk 11); the filed rating examples show CDW as $0",
+    "Safeway's website says proof of prior insurance is needed for a discount; the filed rates (PERR-134856483 / PERR-134905770) contain no prior-insurance factor and observed walk prices match the filed rate, so the price does not depend on it.",
+    "effective date 2026-12-20 is after the filing catalog was last checked against SERFF (2026-10-02); a newer approved Safeway filing may exist, so this is priced on PERR-134856483 / PERR-134905770 (see filing_freshness)",
+    "excess vehicle rated on the manual's 'Excess' experience row; for UMBI, UMPD and COMP that row is above the 54+ row, while the UW guide says 'lowest factors' - the site's choice is not observed"
+   ],
+   "eligibility": [
+    "no underwriting acceptability issue found in the supplied inputs"
+   ]
+  }
+ ]
+}

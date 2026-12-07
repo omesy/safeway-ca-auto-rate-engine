@@ -1,0 +1,206 @@
+{
+ "TOI": "19.0 Personal Auto",
+ "State": "CA",
+ "Effective": "2026-10-15T00:00:00Z",
+ "Applicant": {
+  "First": "Florian",
+  "Last": "Corvinfell",
+  "DOB": "1988-12-04T00:00:00Z",
+  "Gender": "Female",
+  "Marital": "Married",
+  "Employment": {
+   "Status": "Employed",
+   "Occupation": "Software Engineer",
+   "Industry": "Technology"
+  },
+  "Email": "ottogierke1995@yahoo.com",
+  "Phone": "310-555-0155",
+  "SSN": "",
+  "Mailing": {
+   "Line1": "3310 Motor Ave",
+   "Line2": "",
+   "City": "Los Angeles",
+   "State": "CA",
+   "ZIP": "90034"
+  },
+  "Resident": true,
+  "ResidentSince": "2021-06-01T00:00:00Z",
+  "Ownership": "Rent",
+  "ResidenceType": "Manufactured Home"
+ },
+ "Property": null,
+ "Auto": {
+  "Drivers": [
+   {
+    "First": "Florian",
+    "Last": "Corvinfell",
+    "DOB": "1988-12-04T00:00:00Z",
+    "Licence": "",
+    "LicState": "CA",
+    "Relation": "Self",
+    "Status": "Licensed",
+    "Gender": "Female",
+    "Marital": "Married",
+    "Employment": {
+     "Status": "Employed",
+     "Occupation": "Software Engineer",
+     "Industry": "Technology"
+    },
+    "Education": "Masters",
+    "Affiliation": "None",
+    "YearsLicensed": 20,
+    "AgeFirstLicensed": 17,
+    "ForeignLicence": "No",
+    "DefensiveCourse": "No",
+    "Rideshare": "No",
+    "SR22": "No",
+    "WorkViolation": "No",
+    "Losses": null,
+    "Violations": null
+   },
+   {
+    "First": "Marcus",
+    "Last": "Corvinfell",
+    "DOB": "1986-07-21T00:00:00Z",
+    "Licence": "",
+    "LicState": "CA",
+    "Relation": "Spouse",
+    "Status": "Licensed",
+    "Gender": "Male",
+    "Marital": "Married",
+    "Employment": {
+     "Status": "Employed",
+     "Occupation": "Electrician",
+     "Industry": "Construction"
+    },
+    "Education": "Associate",
+    "Affiliation": "None",
+    "YearsLicensed": 23,
+    "AgeFirstLicensed": 16,
+    "ForeignLicence": "No",
+    "DefensiveCourse": "No",
+    "Rideshare": "No",
+    "SR22": "No",
+    "WorkViolation": "No",
+    "Losses": null,
+    "Violations": null
+   }
+  ],
+  "Vehicles": [
+   {
+    "Year": 2021,
+    "Make": "Toyota",
+    "Model": "Prius",
+    "Trim": "LE",
+    "Doors": 4,
+    "Drive": "FWD",
+    "Engine": "1.8L 4-Cyl Hybrid",
+    "VIN": "",
+    "BodyStyle": "Hatchback 4 Door",
+    "Use": "commute",
+    "Cost": 27000,
+    "Mileage": 12000,
+    "OneWayMiles": 9,
+    "CommuteDays": 5,
+    "Garaged": {
+     "Line1": "3310 Motor Ave",
+     "Line2": "",
+     "City": "Los Angeles",
+     "State": "CA",
+     "ZIP": "90034"
+    },
+    "Held": "Owned",
+    "Bought": "2021-06-10T00:00:00Z",
+    "BoughtNew": "Yes",
+    "AntiTheft": "None",
+    "AntiLock": "Yes",
+    "DaytimeLights": "Yes"
+   },
+   {
+    "Year": 2018,
+    "Make": "Ford",
+    "Model": "F-150",
+    "Trim": "XLT",
+    "Doors": 4,
+    "Drive": "4WD",
+    "Engine": "3.5L V6",
+    "VIN": "",
+    "BodyStyle": "Pickup Crew Cab",
+    "Use": "commute",
+    "Cost": 32000,
+    "Mileage": 9000,
+    "OneWayMiles": 9,
+    "CommuteDays": 5,
+    "Garaged": {
+     "Line1": "3310 Motor Ave",
+     "Line2": "",
+     "City": "Los Angeles",
+     "State": "CA",
+     "ZIP": "90034"
+    },
+    "Held": "Owned",
+    "Bought": "2019-02-20T00:00:00Z",
+    "BoughtNew": "No",
+    "AntiTheft": "None",
+    "AntiLock": "Yes",
+    "DaytimeLights": "Yes"
+   }
+  ],
+  "Deductible": "$500"
+ },
+ "Coverages": [
+  {
+   "Name": "Bodily injury",
+   "Limit": "$100,000/$300,000",
+   "Premium": ""
+  },
+  {
+   "Name": "Property damage",
+   "Limit": "$50,000",
+   "Premium": ""
+  },
+  {
+   "Name": "Uninsured motorist bodily injury",
+   "Limit": "$100,000/$300,000",
+   "Premium": ""
+  },
+  {
+   "Name": "Uninsured motorist property damage",
+   "Limit": "No Coverage",
+   "Premium": ""
+  },
+  {
+   "Name": "Medical payments",
+   "Limit": "$5,000",
+   "Premium": ""
+  },
+  {
+   "Name": "Comprehensive",
+   "Limit": "$500",
+   "Premium": ""
+  },
+  {
+   "Name": "Collision",
+   "Limit": "$500",
+   "Premium": ""
+  },
+  {
+   "Name": "Rental reimbursement",
+   "Limit": "No Coverage",
+   "Premium": ""
+  },
+  {
+   "Name": "Towing",
+   "Limit": "No Coverage",
+   "Premium": ""
+  }
+ ],
+ "Prior": {
+  "Insured": "Yes",
+  "Carrier": "State Farm",
+  "Since": "2023-11-15T00:00:00Z",
+  "Until": "0001-01-01T00:00:00Z",
+  "Lapse": "No",
+  "Limits": "$100,000/$300,000"
+ }
+}

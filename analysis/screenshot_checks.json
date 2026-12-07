@@ -1,0 +1,11 @@
+{
+ "_about": "Price screenshots inspected by hand for points the harness could not pin to a single cause. 'applied' is the option shown in the coverage header (what the site priced); 'clicked' is the radio button selected. applied != clicked means the page had not processed the click when captured.",
+ "checks": {
+  "walk_03/screenshots/056_price.png": {"lever": "vehicle 3's comprehensive deductible", "clicked": "$200 Deductible", "applied": "NONE", "price_shown": "0.00", "verdict": "stale_capture"},
+  "walk_04/screenshots/056_price.png": {"lever": "vehicle 3's comprehensive deductible", "clicked": "$200 Deductible", "applied": "NONE", "price_shown": "0.00", "verdict": "stale_capture"},
+  "walk_07/screenshots/051_price.png": {"lever": "vehicle 2's rental", "clicked": "$30 / 30 DAYS", "applied": "NONE", "price_shown": "0.00", "verdict": "stale_capture"},
+  "walk_10/screenshots/052_price.png": {"lever": "vehicle 2's rental", "clicked": "$50 / 30 DAYS", "applied": "$30 / 30 DAYS", "price_shown": "14.00", "verdict": "stale_capture"},
+  "walk_10/screenshots/051_price.png": {"lever": "vehicle 2's rental", "clicked": "$40 / 30 DAYS", "applied": "$30 / 30 DAYS", "price_shown": "14.00", "verdict": "stale_capture"},
+  "walk_06/screenshots/032_price.png": {"lever": "collision deductible", "clicked": "$2,000 Deductible", "applied": "$2,000 Deductible", "price_shown": "173.00", "verdict": "genuine site price; engine 172 (needs factor >= 0.65016 vs filed 0.65)"}
+ }
+}

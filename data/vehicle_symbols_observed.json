@@ -1,0 +1,14 @@
+{
+  "_about": "Comp/Coll symbol factors the Safeway website used for VIN-less vehicles. NOT in any filing: the site decodes Year/Make/Model/Style to an ISO symbol (separate comp and coll symbols). Back-solved from walk anchors with every other factor taken from PERR-134856483; each pair is the unique solution and is stable across walks. Replace with a licensed ISO symbol lookup in production.",
+  "vehicles": {
+    "2021|TOYOTA|RAV4":     {"COMP": 8.562,  "COLL": 2.482, "evidence": ["walk_01","walk_02","walk_03","walk_04","walk_05"]},
+    "2011|TOYOTA|COROLLA":  {"COMP": 8.562,  "COLL": 3.261, "evidence": ["walk_01","walk_02","walk_03","walk_04","walk_05"]},
+    "2020|HONDA|ODYSSEY":   {"COMP": 11.092, "COLL": 2.895, "evidence": ["walk_01","walk_02","walk_03","walk_04","walk_05"]},
+    "2016|BMW|3 SERIES":    {"COMP": 16.827, "COLL": 4.862, "evidence": ["walk_06"]},
+    "2023|SUBARU|OUTBACK":  {"COMP": 10.285, "COLL": 2.482, "evidence": ["walk_06"]},
+    "2019|TOYOTA|CAMRY":    {"COMP": 12.842, "COLL": 3.677, "evidence": ["walk_07","walk_08","walk_10"]},
+    "2014|HONDA|CIVIC":     {"COMP": 6.569,  "COLL": 2.895, "evidence": ["walk_07","walk_08","walk_10"]},
+    "2021|TOYOTA|PRIUS":    {"COMP": 11.873, "COLL": 3.802, "evidence": ["walk_09"]},
+    "2018|FORD|F-150":      {"COMP": 8.562,  "COLL": 1.845, "evidence": ["walk_09"]}
+  }
+}

@@ -1,0 +1,100 @@
+{
+ "_about": "Rules from the Underwriting Guide (PERR-134905770, eff. 2026-07-10; document dated Aug 1 2025) that the rating manual does not carry. Hand-entered with page citations; merged into factors.json by extract/extract_factors.py.",
+ "fees": {
+  "_source": "Underwriting Guide (PERR-134905770, eff. 2026-07-10; document dated Aug 1 2025), p.18 'Policy, and Fraud Fees'",
+  "policy_fee": {
+   "new": {
+    "6": {
+     "all_gd": 32,
+     "otherwise": 40
+    },
+    "12": {
+     "all_gd": 52,
+     "otherwise": 65
+    }
+   },
+   "renewal": {
+    "6": {
+     "all_gd": 20,
+     "otherwise": 25
+    },
+    "12": {
+     "all_gd": 40,
+     "otherwise": 50
+    }
+   }
+  },
+  "fraud_fee_per_vehicle": 0.88,
+  "_fraud_note": "Amount not printed in the filing (CDI pass-through). $0.88/vehicle inferred from walk fee totals (524/524 points, all 6-month new business).",
+  "sr22": {
+   "_source": "Underwriting Guide (PERR-134905770, eff. 2026-07-10) p.8 'Financial Responsibility Filings' \u00a7B SR22 FILING",
+   "owner": 30.0,
+   "operator": 30.0,
+   "broad": 60.0,
+   "_note": "Fee only; no rating factor. Form type (Owner's/Operator's $30 vs Broad Form $60) is required to pick the amount; the website asks only yes/no."
+  }
+ },
+ "good_driver_rules": {
+  "_source": "Underwriting Guide (PERR-134905770) p.5 'Good Driver Qualifications'",
+  "min_years_licensed": 3,
+  "lookback_years": 3,
+  "max_dmv_points": 1,
+  "max_pd_accidents": 1,
+  "bi_accident_disqualifies": true,
+  "major_conviction_disqualifies": true,
+  "dui_lookback_years": 10
+ },
+ "violation_rules": {
+  "_source": "Underwriting Guide (PERR-134905770) p.6-7 'Accidents and Convictions' (experience period); Rating Manual p.8 'Surcharge Rating Points'",
+  "lookback_years": {
+   "minor": 3,
+   "accident_pd": 3,
+   "accident_bi": 3,
+   "major": 10
+  },
+  "dmv_points": {
+   "minor": 1,
+   "accident_pd": 1,
+   "accident_bi": 1,
+   "major": 2
+  }
+ },
+ "good_student": {
+  "_source": "Underwriting Guide (PERR-134905770) p.14 'Good Student'",
+  "min_gpa": 3.0,
+  "max_years_licensed": 8
+ },
+ "mature_driver": {
+  "_source": "Underwriting Guide (PERR-134905770) p.14 'Mature Driver'",
+  "min_age": 55,
+  "course_valid_years": 3
+ },
+ "offered_limits": {
+  "_source": "Underwriting Guide (PERR-134905770) p.16 'Coverage Limits and Deductibles'; Rating Manual p.3 note: limits below 30/60/15 expired 2024-12-31",
+  "BIPD": [
+   "30/60/15",
+   "50/100/25",
+   "50/100/50",
+   "100/300/25",
+   "100/300/50",
+   "100/300/100"
+  ],
+  "UMBI": [
+   "30/60"
+  ],
+  "MED": [
+   "500",
+   "1000",
+   "2000",
+   "5000"
+  ],
+  "deductible": [
+   "100",
+   "200",
+   "250",
+   "500",
+   "1000",
+   "2000"
+  ]
+ }
+}

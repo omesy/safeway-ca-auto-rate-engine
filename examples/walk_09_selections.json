@@ -1,0 +1,13 @@
+{
+ "rental": "NONE",
+ "medical payments": "NONE",
+ "vehicle 2's rental": "NONE",
+ "collision deductible": "$500 Deductible",
+ "comprehensive deductible": "$500 Deductible",
+ "bodily injury / property damage": "$100,000/$300,000/$50,000",
+ "uninsured motorist bodily injury": "NONE",
+ "vehicle 2's collision deductible": "$500 Deductible",
+ "uninsured motorist property damage": "NO",
+ "vehicle 2's comprehensive deductible": "$500 Deductible",
+ "vehicle 2's uninsured motorist property damage": "NO"
+}

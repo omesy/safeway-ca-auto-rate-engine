@@ -1,0 +1,5 @@
+{
+ "_about": "When the list of Safeway CA filings (input_source/filings/manifest.json, engine RATE_SETS / CLASS_PLANS / EXCLUDED) was last checked against SERFF. scripts/serff_watch.py updates 'refreshed' after a search that finds nothing new.",
+ "refreshed": "2026-10-02",
+ "how": "manifest.json assembled from a SERFF Filing Access search (file date 2026-10-02)"
+}

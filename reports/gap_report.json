@@ -1,0 +1,654 @@
+{
+  "summary": {
+    "priced_points": 524,
+    "exact_total": 498,
+    "mismatched_points": 26,
+    "by_class": {
+      "stale_capture": 20,
+      "rounding_residual": 1,
+      "site_total_inconsistent": 5
+    },
+    "skipped_points": 11,
+    "recheck_differs_from_anchor": 1,
+    "unexplained": 0,
+    "class_definitions": {
+      "stale_capture": "The captured site price equals the engine price of a previous option on the same axis (page not refreshed), sometimes confirmed by a screenshot where the clicked radio differs from the applied option.",
+      "stale_or_substituted": "Site lines equal the engine price for a different option on the same axis than the recorded target (stale page or silent substitution).",
+      "assignment_tiebreak": "An alternate driver-to-vehicle assignment matches the site; the default UW p.12 ranking does not.",
+      "rounding_residual": "The changed coverage line differs by at most $2 after other gap classes are ruled out.",
+      "site_total_inconsistent": "Every coverage line matches the engine, but the site's displayed Total Premium does not equal the sum of its own line premiums.",
+      "unexplained": "No classifier rule matched after assignment and option searches."
+    },
+    "match": {
+      "anchors": "10/10",
+      "points": "498/524",
+      "lines": "8311/8332",
+      "fees": "524/524"
+    }
+  },
+  "mismatches": [
+    {
+      "walk": "walk_03",
+      "axis": "vehicle 3's comprehensive deductible",
+      "target": "$100 Deductible",
+      "total_site": "1499.64",
+      "total_engine": "1569.64",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 3)",
+          "site": "0.00",
+          "engine": "70.00",
+          "difference": "70.00"
+        }
+      ],
+      "site_line_sum": "1465.00",
+      "site_displayed_total_premium": "1465.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option 'NONE' (page not refreshed when captured)",
+      "screenshot": "walk_03/screenshots/055_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_03",
+      "axis": "vehicle 3's comprehensive deductible",
+      "target": "$200 Deductible",
+      "total_site": "1499.64",
+      "total_engine": "1564.64",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 3)",
+          "site": "0.00",
+          "engine": "65.00",
+          "difference": "65.00"
+        }
+      ],
+      "site_line_sum": "1465.00",
+      "site_displayed_total_premium": "1465.00",
+      "gap_class": "stale_capture",
+      "reason": "screenshot shows '$200 Deductible' clicked but 'NONE' applied and priced: page not refreshed when captured",
+      "screenshot": "walk_03/screenshots/056_price.png",
+      "screenshot_check": {
+        "lever": "vehicle 3's comprehensive deductible",
+        "clicked": "$200 Deductible",
+        "applied": "NONE",
+        "price_shown": "0.00",
+        "verdict": "stale_capture"
+      }
+    },
+    {
+      "walk": "walk_04",
+      "axis": "vehicle 3's comprehensive deductible",
+      "target": "$100 Deductible",
+      "total_site": "2145.64",
+      "total_engine": "2215.64",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 3)",
+          "site": "0.00",
+          "engine": "70.00",
+          "difference": "70.00"
+        }
+      ],
+      "site_line_sum": "2111.00",
+      "site_displayed_total_premium": "2111.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option 'NONE' (page not refreshed when captured)",
+      "screenshot": "walk_04/screenshots/055_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_04",
+      "axis": "vehicle 3's comprehensive deductible",
+      "target": "$200 Deductible",
+      "total_site": "2145.64",
+      "total_engine": "2210.64",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 3)",
+          "site": "0.00",
+          "engine": "65.00",
+          "difference": "65.00"
+        }
+      ],
+      "site_line_sum": "2111.00",
+      "site_displayed_total_premium": "2111.00",
+      "gap_class": "stale_capture",
+      "reason": "screenshot shows '$200 Deductible' clicked but 'NONE' applied and priced: page not refreshed when captured",
+      "screenshot": "walk_04/screenshots/056_price.png",
+      "screenshot_check": {
+        "lever": "vehicle 3's comprehensive deductible",
+        "clicked": "$200 Deductible",
+        "applied": "NONE",
+        "price_shown": "0.00",
+        "verdict": "stale_capture"
+      }
+    },
+    {
+      "walk": "walk_05",
+      "axis": "vehicle 2's rental",
+      "target": "$20 / 30 DAYS",
+      "total_site": "1600.64",
+      "total_engine": "1610.64",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "0.00",
+          "engine": "10.00",
+          "difference": "10.00"
+        }
+      ],
+      "site_line_sum": "1566.00",
+      "site_displayed_total_premium": "1566.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option 'NONE' (page not refreshed when captured)",
+      "screenshot": "walk_05/screenshots/050_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_06",
+      "axis": "collision deductible",
+      "target": "$2,000 Deductible",
+      "total_site": "997.76",
+      "total_engine": "996.76",
+      "lines": [
+        {
+          "line": "Collision Coverage",
+          "site": "173.00",
+          "engine": "172.00",
+          "difference": "-1.00"
+        }
+      ],
+      "site_line_sum": "964.00",
+      "site_displayed_total_premium": "964.00",
+      "gap_class": "rounding_residual",
+      "reason": "within $2 on the changed line; rounding/factor precision not yet reproduced",
+      "screenshot": "walk_06/screenshots/032_price.png",
+      "screenshot_check": {
+        "lever": "collision deductible",
+        "clicked": "$2,000 Deductible",
+        "applied": "$2,000 Deductible",
+        "price_shown": "173.00",
+        "verdict": "genuine site price; engine 172 (needs factor >= 0.65016 vs filed 0.65)"
+      }
+    },
+    {
+      "walk": "walk_06",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$250 Deductible",
+      "total_site": "968.76",
+      "total_engine": "966.76",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 2)",
+          "site": "62.00",
+          "engine": "60.00",
+          "difference": "-2.00"
+        }
+      ],
+      "site_line_sum": "935.00",
+      "site_displayed_total_premium": "935.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$200 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_06/screenshots/041_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_06",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$1,000 Deductible",
+      "total_site": "966.76",
+      "total_engine": "954.76",
+      "lines": [],
+      "site_line_sum": "921.00",
+      "site_displayed_total_premium": "933.00",
+      "gap_class": "site_total_inconsistent",
+      "reason": "every line matches, but the site's own lines sum to 921.00 while it shows Total Premium 933.00 (total not refreshed at capture)",
+      "screenshot": "walk_06/screenshots/042_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_07",
+      "axis": "vehicle 2's collision deductible",
+      "target": "$100 Deductible",
+      "total_site": "2731.76",
+      "total_engine": "2859.76",
+      "lines": [
+        {
+          "line": "Collision Coverage (vehicle 2)",
+          "site": "0.00",
+          "engine": "128.00",
+          "difference": "128.00"
+        }
+      ],
+      "site_line_sum": "2690.00",
+      "site_displayed_total_premium": "2690.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option 'NONE' (page not refreshed when captured)",
+      "screenshot": "walk_07/screenshots/044_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_07",
+      "axis": "vehicle 2's collision deductible",
+      "target": "$200 Deductible",
+      "total_site": "2859.76",
+      "total_engine": "2851.76",
+      "lines": [
+        {
+          "line": "Collision Coverage (vehicle 2)",
+          "site": "128.00",
+          "engine": "120.00",
+          "difference": "-8.00"
+        }
+      ],
+      "site_line_sum": "2818.00",
+      "site_displayed_total_premium": "2818.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$100 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_07/screenshots/045_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_07",
+      "axis": "vehicle 2's collision deductible",
+      "target": "$250 Deductible",
+      "total_site": "2851.76",
+      "total_engine": "2847.76",
+      "lines": [
+        {
+          "line": "Collision Coverage (vehicle 2)",
+          "site": "120.00",
+          "engine": "116.00",
+          "difference": "-4.00"
+        }
+      ],
+      "site_line_sum": "2810.00",
+      "site_displayed_total_premium": "2810.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$200 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_07/screenshots/046_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_07",
+      "axis": "vehicle 2's rental",
+      "target": "$20 / 30 DAYS",
+      "total_site": "2838.76",
+      "total_engine": "2848.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "0.00",
+          "engine": "10.00",
+          "difference": "10.00"
+        }
+      ],
+      "site_line_sum": "2797.00",
+      "site_displayed_total_premium": "2797.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option 'NONE' (page not refreshed when captured)",
+      "screenshot": "walk_07/screenshots/050_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_07",
+      "axis": "vehicle 2's rental",
+      "target": "$30 / 30 DAYS",
+      "total_site": "2838.76",
+      "total_engine": "2852.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "0.00",
+          "engine": "14.00",
+          "difference": "14.00"
+        }
+      ],
+      "site_line_sum": "2797.00",
+      "site_displayed_total_premium": "2797.00",
+      "gap_class": "stale_capture",
+      "reason": "screenshot shows '$30 / 30 DAYS' clicked but 'NONE' applied and priced: page not refreshed when captured",
+      "screenshot": "walk_07/screenshots/051_price.png",
+      "screenshot_check": {
+        "lever": "vehicle 2's rental",
+        "clicked": "$30 / 30 DAYS",
+        "applied": "NONE",
+        "price_shown": "0.00",
+        "verdict": "stale_capture"
+      }
+    },
+    {
+      "walk": "walk_08",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$250 Deductible",
+      "total_site": "2695.76",
+      "total_engine": "2694.76",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 2)",
+          "site": "35.00",
+          "engine": "34.00",
+          "difference": "-1.00"
+        }
+      ],
+      "site_line_sum": "2654.00",
+      "site_displayed_total_premium": "2654.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$200 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_08/screenshots/040_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_08",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$2,000 Deductible",
+      "total_site": "2687.76",
+      "total_engine": "2682.76",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 2)",
+          "site": "27.00",
+          "engine": "22.00",
+          "difference": "-5.00"
+        }
+      ],
+      "site_line_sum": "2646.00",
+      "site_displayed_total_premium": "2646.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$1,000 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_08/screenshots/042_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_08",
+      "axis": "vehicle 2's collision deductible",
+      "target": "$250 Deductible",
+      "total_site": "2815.76",
+      "total_engine": "2812.76",
+      "lines": [],
+      "site_line_sum": "2771.00",
+      "site_displayed_total_premium": "2774.00",
+      "gap_class": "site_total_inconsistent",
+      "reason": "every line matches, but the site's own lines sum to 2771.00 while it shows Total Premium 2774.00 (total not refreshed at capture)",
+      "screenshot": "walk_08/screenshots/046_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_08",
+      "axis": "vehicle 2's collision deductible",
+      "target": "$1,000 Deductible",
+      "total_site": "2812.76",
+      "total_engine": "2788.76",
+      "lines": [
+        {
+          "line": "Collision Coverage (vehicle 2)",
+          "site": "121.00",
+          "engine": "97.00",
+          "difference": "-24.00"
+        }
+      ],
+      "site_line_sum": "2771.00",
+      "site_displayed_total_premium": "2771.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$250 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_08/screenshots/047_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_09",
+      "axis": "rental",
+      "target": "$20 / 30 DAYS",
+      "total_site": "1866.76",
+      "total_engine": "1876.76",
+      "lines": [],
+      "site_line_sum": "1843.00",
+      "site_displayed_total_premium": "1833.00",
+      "gap_class": "site_total_inconsistent",
+      "reason": "every line matches, but the site's own lines sum to 1843.00 while it shows Total Premium 1833.00 (total not refreshed at capture)",
+      "screenshot": "walk_09/screenshots/033_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_09",
+      "axis": "rental",
+      "target": "$40 / 30 DAYS",
+      "total_site": "1880.76",
+      "total_engine": "1886.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days)",
+          "site": "14.00",
+          "engine": "20.00",
+          "difference": "6.00"
+        }
+      ],
+      "site_line_sum": "1847.00",
+      "site_displayed_total_premium": "1847.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$30 / 30 DAYS' (page not refreshed when captured)",
+      "screenshot": "walk_09/screenshots/035_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_09",
+      "axis": "rental",
+      "target": "$50 / 30 DAYS",
+      "total_site": "1886.76",
+      "total_engine": "1891.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days)",
+          "site": "20.00",
+          "engine": "25.00",
+          "difference": "5.00"
+        }
+      ],
+      "site_line_sum": "1853.00",
+      "site_displayed_total_premium": "1853.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$40 / 30 DAYS' (page not refreshed when captured)",
+      "screenshot": "walk_09/screenshots/036_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_09",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$200 Deductible",
+      "total_site": "1767.76",
+      "total_engine": "1764.76",
+      "lines": [],
+      "site_line_sum": "1731.00",
+      "site_displayed_total_premium": "1734.00",
+      "gap_class": "site_total_inconsistent",
+      "reason": "every line matches, but the site's own lines sum to 1731.00 while it shows Total Premium 1734.00 (total not refreshed at capture)",
+      "screenshot": "walk_09/screenshots/039_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_09",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$2,000 Deductible",
+      "total_site": "1753.76",
+      "total_engine": "1746.76",
+      "lines": [
+        {
+          "line": "Comprehensive Coverage (vehicle 2)",
+          "site": "39.00",
+          "engine": "32.00",
+          "difference": "-7.00"
+        }
+      ],
+      "site_line_sum": "1720.00",
+      "site_displayed_total_premium": "1720.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$1,000 Deductible' (page not refreshed when captured)",
+      "screenshot": "walk_09/screenshots/042_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_10",
+      "axis": "vehicle 2's comprehensive deductible",
+      "target": "$2,000 Deductible",
+      "total_site": "2846.76",
+      "total_engine": "2838.76",
+      "lines": [],
+      "site_line_sum": "2797.00",
+      "site_displayed_total_premium": "2805.00",
+      "gap_class": "site_total_inconsistent",
+      "reason": "every line matches, but the site's own lines sum to 2797.00 while it shows Total Premium 2805.00 (total not refreshed at capture)",
+      "screenshot": "walk_10/screenshots/041_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_10",
+      "axis": "vehicle 2's rental",
+      "target": "$30 / 30 DAYS",
+      "total_site": "3034.76",
+      "total_engine": "3038.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "10.00",
+          "engine": "14.00",
+          "difference": "4.00"
+        }
+      ],
+      "site_line_sum": "2993.00",
+      "site_displayed_total_premium": "2993.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$20 / 30 DAYS' (page not refreshed when captured)",
+      "screenshot": "walk_10/screenshots/050_price.png",
+      "screenshot_check": null
+    },
+    {
+      "walk": "walk_10",
+      "axis": "vehicle 2's rental",
+      "target": "$40 / 30 DAYS",
+      "total_site": "3038.76",
+      "total_engine": "3044.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "14.00",
+          "engine": "20.00",
+          "difference": "6.00"
+        }
+      ],
+      "site_line_sum": "2997.00",
+      "site_displayed_total_premium": "2997.00",
+      "gap_class": "stale_capture",
+      "reason": "site shows the price of the previous option '$30 / 30 DAYS' (page not refreshed when captured)",
+      "screenshot": "walk_10/screenshots/051_price.png",
+      "screenshot_check": {
+        "lever": "vehicle 2's rental",
+        "clicked": "$40 / 30 DAYS",
+        "applied": "$30 / 30 DAYS",
+        "price_shown": "14.00",
+        "verdict": "stale_capture"
+      }
+    },
+    {
+      "walk": "walk_10",
+      "axis": "vehicle 2's rental",
+      "target": "$50 / 30 DAYS",
+      "total_site": "3038.76",
+      "total_engine": "3049.76",
+      "lines": [
+        {
+          "line": "Rental (max daily/days) (vehicle 2)",
+          "site": "14.00",
+          "engine": "25.00",
+          "difference": "11.00"
+        }
+      ],
+      "site_line_sum": "2997.00",
+      "site_displayed_total_premium": "2997.00",
+      "gap_class": "stale_capture",
+      "reason": "screenshot shows '$50 / 30 DAYS' clicked but '$30 / 30 DAYS' applied and priced: page not refreshed when captured",
+      "screenshot": "walk_10/screenshots/052_price.png",
+      "screenshot_check": {
+        "lever": "vehicle 2's rental",
+        "clicked": "$50 / 30 DAYS",
+        "applied": "$30 / 30 DAYS",
+        "price_shown": "14.00",
+        "verdict": "stale_capture"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "walk": "walk_01",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_02",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_03",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_04",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_05",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_05",
+      "axis": "vehicle 2's rental",
+      "target": "$30 / 30 DAYS",
+      "site_reason": "the vehicle 2's rental control does not offer $30 / 30 DAYS"
+    },
+    {
+      "walk": "walk_06",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_07",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_08",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_09",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    },
+    {
+      "walk": "walk_10",
+      "axis": "bodily injury / property damage",
+      "target": "NONE",
+      "site_reason": "the bodily injury / property damage control does not offer NONE: the page priced nothing with NONE"
+    }
+  ],
+  "recheck_vs_anchor": [
+    {
+      "walk": "walk_10",
+      "anchor": "$3,024.76",
+      "recheck": "$3,049.76",
+      "difference": "25.00"
+    }
+  ]
+}

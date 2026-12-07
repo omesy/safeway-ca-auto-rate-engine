@@ -1,0 +1,65 @@
+{
+ "effective_date": "2026-12-20",
+ "garaging_zip": "90034",
+ "drivers": [
+  {
+   "first_name": "Testa",
+   "last_name": "Walkeleven",
+   "date_of_birth": "1962-03-10",
+   "relation": "self",
+   "marital_status": "single",
+   "years_licensed": 40,
+   "mvr_checked": true,
+   "sr22": "no"
+  }
+ ],
+ "vehicles": [
+  {
+   "year": 2021,
+   "make": "Toyota",
+   "model": "Prius",
+   "trim": "LE",
+   "use": "commute",
+   "annual_miles": 12000,
+   "one_way_miles": 9,
+   "iso_symbol": {
+    "comp": 34,
+    "coll": 38
+   }
+  },
+  {
+   "year": 2018,
+   "make": "Ford",
+   "model": "F-150",
+   "trim": "XLT",
+   "use": "commute",
+   "annual_miles": 9000,
+   "one_way_miles": 9,
+   "iso_symbol": {
+    "comp": 34,
+    "coll": 18
+   }
+  }
+ ],
+ "coverages": {
+  "bodily_injury_property_damage": "100/300/50",
+  "uninsured_motorist_bodily_injury": "30/60",
+  "medical_payments": 1000,
+  "vehicles": [
+   {
+    "comprehensive_deductible": 500,
+    "collision_deductible": 500,
+    "cdw": true
+   },
+   {
+    "comprehensive_deductible": 500,
+    "collision_deductible": 500,
+    "cdw": true
+   }
+  ]
+ },
+ "prior_insurance": {
+  "status": "continuous",
+  "proof_available": true
+ }
+}

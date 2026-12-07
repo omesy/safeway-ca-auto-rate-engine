@@ -1,0 +1,1250 @@
+{
+ "engine": {
+  "version": "v6",
+  "walk_match": {
+   "anchors_exact": "10/10",
+   "points_exact": "498/524",
+   "lines_exact": "8311/8332",
+   "fees_exact": "524/524"
+  }
+ },
+ "filing": {
+  "rate_filing": "PERR-134856483",
+  "effective": "2026-07-01",
+  "status": "Approved 2026-06-24, +0.7%",
+  "class_plan": "PERR-134905770",
+  "class_plan_status": "Approved 2026-07-10 (effective on approval)",
+  "uw_guide": "Underwriting Guide (PERR-134905770, eff. 2026-07-10)",
+  "excluded_filings": {
+   "PERR-134193184": "Withdrawn 2024-08-08",
+   "PERR-134824969": "Rejected at intake 2026-02-23",
+   "PERR-134855530": "Withdrawn 2026-02-25",
+   "PERR-134796404": "Form filing (policy jacket, eff. 2026-04-01) - no rates",
+   "PERR-134207626": "Superseded on 2026-07-01 by PERR-134856483",
+   "PERR-134228158": "Superseded on 2026-07-10 by PERR-134905770"
+  }
+ },
+ "term_months": 6,
+ "driver_assignment": {
+  "vehicle 1": "Florian Corvinfell (Self)",
+  "vehicle 2": "Marcus Corvinfell (Spouse)"
+ },
+ "unrated_drivers": [],
+ "lines": {
+  "Bodily Injury and Property Damage": "1372.00",
+  "Uninsured Motorist Bodily Injury": "0.00",
+  "Medical Payments": "0.00",
+  "Comprehensive Coverage": "59.00",
+  "Collision Coverage": "250.00",
+  "Uninsured Motorist Property Damage": "0.00",
+  "Collision Deductable Waiver (CDW)": "0.00",
+  "Rental (max daily/days)": "0.00",
+  "Comprehensive Coverage (vehicle 2)": "45.00",
+  "Collision Coverage (vehicle 2)": "107.00",
+  "Uninsured Motorist Property Damage (vehicle 2)": "0.00",
+  "Collision Deductable Waiver (CDW) (vehicle 2)": "0.00",
+  "Rental (max daily/days) (vehicle 2)": "0.00"
+ },
+ "total_premium": "1833.00",
+ "total_fees": "33.76",
+ "total": "1866.76",
+ "requested_vs_priced": [
+  {
+   "status": "all coverages priced exactly as requested"
+  }
+ ],
+ "eligibility": [
+  "no underwriting acceptability issue found in the supplied inputs"
+ ],
+ "confidence": {
+  "vehicle 1 physical damage": "medium",
+  "vehicle 2 physical damage": "medium",
+  "liability/UM/med": "high"
+ },
+ "missing_inputs_that_could_change_price": [
+  "MVR / violations detail (points assumed 0)",
+  "VIN (no ISO symbol; physical-damage symbol inferred)",
+  "prior insurance proof (site warns it can change the quote)"
+ ],
+ "assumptions": [
+  {
+   "field": "vehicle 1.symbol",
+   "assumed": "comp 11.873 / coll 3.802",
+   "why": "no VIN; used symbol observed on Safeway site for 2021|TOYOTA|PRIUS (walk_09) - not from filing"
+  },
+  {
+   "field": "vehicle 2.symbol",
+   "assumed": "comp 8.562 / coll 1.845",
+   "why": "no VIN; used symbol observed on Safeway site for 2018|FORD|F-150 (walk_09) - not from filing"
+  },
+  {
+   "field": "policy.new_business",
+   "assumed": true,
+   "why": "quote is new business: renewal factor 1.000, new-business policy fee"
+  }
+ ],
+ "warnings": [],
+ "trace": [
+  {
+   "scope": "Florian Corvinfell (Self)",
+   "coverage": "GOOD DRIVER",
+   "step": "qualifies",
+   "op": "=",
+   "value": "True",
+   "result": null,
+   "source": "Underwriting Guide (PERR-134905770) p.5 'Good Driver Qualifications'"
+  },
+  {
+   "scope": "Marcus Corvinfell (Spouse)",
+   "coverage": "GOOD DRIVER",
+   "step": "qualifies",
+   "op": "=",
+   "value": "True",
+   "result": null,
+   "source": "Underwriting Guide (PERR-134905770) p.5 'Good Driver Qualifications'"
+  },
+  {
+   "scope": "policy",
+   "coverage": "ASSIGN",
+   "step": "driver x vehicle premium matrix",
+   "op": "=",
+   "value": "{'vehicle 1': {'Florian Corvinfell (Self)': '1062.0', 'Marcus Corvinfell (Spouse)': '1062.0'}, 'vehicle 2': {'Florian Corvinfell (Self)': '771.0', 'Marcus Corvinfell (Spouse)': '771.0'}}",
+   "result": null,
+   "source": "UW guide (PERR-134905770) p.12 Driver Assignment Rules"
+  },
+  {
+   "scope": "policy",
+   "coverage": "ASSIGN",
+   "step": "vehicle rank (highest premium with any driver)",
+   "op": "=",
+   "value": "['vehicle 1', 'vehicle 2']",
+   "result": null,
+   "source": "'highest rated vehicle' read as the vehicle's highest cell; fits 419/419 informative walk points"
+  },
+  {
+   "scope": "policy",
+   "coverage": "ASSIGN",
+   "step": "driver rank (premium on top vehicle, ties by next vehicle)",
+   "op": "=",
+   "value": "['Florian Corvinfell (Self)', 'Marcus Corvinfell (Spouse)']",
+   "result": null,
+   "source": "'highest rated driver' read as premium on the highest rated vehicle; fits 419/419 informative walk points"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "base rate",
+   "op": "=",
+   "value": "102.97",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "frequency band 2",
+   "op": "x",
+   "value": "1.18",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "severity band 7",
+   "op": "x",
+   "value": "1.08",
+   "result": "131",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.81",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "limit 100/300/50",
+   "op": "x",
+   "value": "1.45",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 bipd_limits"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "model year 2021",
+   "op": "x",
+   "value": "1.461",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "224.79",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.025",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "car type 18 STANDARD HYBRID/ELECTRIC",
+   "op": "+",
+   "value": "0.1",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.115 \u00b7 'TOYOTA PRIUS LE' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "1.065",
+   "result": "239.40",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.051",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.095",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "mileage 10001-12000",
+   "op": "+",
+   "value": "1.685",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.21",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "DRIVER FACTORS (Florian Corvinfell (Self))",
+   "op": "x",
+   "value": "0.824 x 3.895",
+   "result": "768.35",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.954",
+   "result": "733",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "base rate",
+   "op": "=",
+   "value": "1.53",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "frequency band 14",
+   "op": "x",
+   "value": "1.435",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "severity band 5",
+   "op": "x",
+   "value": "1.03",
+   "result": "2",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.865",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "symbol observed",
+   "op": "x",
+   "value": "11.873",
+   "result": null,
+   "source": "vehicle_symbols_observed.json [2021|TOYOTA|PRIUS] (inferred from walks, not filed)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "model year 2021",
+   "op": "x",
+   "value": "1.557",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "31.98",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "-0.07",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.15",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "anti-theft NO DEVICE",
+   "op": "+",
+   "value": "0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 anti_theft"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "car type 18 STANDARD HYBRID/ELECTRIC",
+   "op": "+",
+   "value": "-0.1",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.115 \u00b7 'TOYOTA PRIUS LE' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "0.69",
+   "result": "22.07",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "deductible $500",
+   "op": "x",
+   "value": "0.92",
+   "result": "20.30",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 deductible; applied after vehicle factor as the site does (worksheet lists it in raw premium; same filed totals, fits 3 more walk points); rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.068",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.04",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.15",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "mileage 10001-12000",
+   "op": "+",
+   "value": "2.1",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.031",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "DRIVER FACTORS (Florian Corvinfell (Self))",
+   "op": "x",
+   "value": "0.732 x 4.131",
+   "result": "61.39",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COMP",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.962",
+   "result": "59",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "base rate",
+   "op": "=",
+   "value": "25.11",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "frequency band 3",
+   "op": "x",
+   "value": "0.9",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "severity band 13",
+   "op": "x",
+   "value": "0.91",
+   "result": "21",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.82",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "symbol observed",
+   "op": "x",
+   "value": "3.802",
+   "result": null,
+   "source": "vehicle_symbols_observed.json [2021|TOYOTA|PRIUS] (inferred from walks, not filed)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "model year 2021",
+   "op": "x",
+   "value": "1.557",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "101.94",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.03",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "car type 18 STANDARD HYBRID/ELECTRIC",
+   "op": "+",
+   "value": "0.085",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.115 \u00b7 'TOYOTA PRIUS LE' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "1.065",
+   "result": "108.57",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "deductible $500",
+   "op": "x",
+   "value": "0.92",
+   "result": "99.88",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 deductible; applied after vehicle factor as the site does (worksheet lists it in raw premium; same filed totals, fits 3 more walk points); rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.088",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.2",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.015",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "mileage 10001-12000",
+   "op": "+",
+   "value": "1.605",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.25",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "DRIVER FACTORS (Florian Corvinfell (Self))",
+   "op": "x",
+   "value": "0.677 x 3.855",
+   "result": "260.67",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "COLL",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.96",
+   "result": "250",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 1",
+   "coverage": "BIPD",
+   "step": "expense additive (gd, first vehicle)",
+   "op": "+",
+   "value": "20.0",
+   "result": "753.0",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 expense_additive"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "base rate",
+   "op": "=",
+   "value": "102.97",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "frequency band 2",
+   "op": "x",
+   "value": "1.18",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "severity band 7",
+   "op": "x",
+   "value": "1.08",
+   "result": "131",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.81",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "limit 100/300/50",
+   "op": "x",
+   "value": "1.45",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 bipd_limits"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "model year 2018",
+   "op": "x",
+   "value": "1.38",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "212.33",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.025",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "car type 1 DOMESTIC",
+   "op": "+",
+   "value": "-0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.61 \u00b7 'FORD F150 XLT' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "0.945",
+   "result": "200.65",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.051",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.095",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "mileage 8001-10000",
+   "op": "+",
+   "value": "1.622",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.21",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "DRIVER FACTORS (Marcus Corvinfell (Spouse))",
+   "op": "x",
+   "value": "0.824 x 3.832",
+   "result": "633.57",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.954",
+   "result": "604",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "base rate",
+   "op": "=",
+   "value": "1.53",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "frequency band 14",
+   "op": "x",
+   "value": "1.435",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "severity band 5",
+   "op": "x",
+   "value": "1.03",
+   "result": "2",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.865",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "symbol observed",
+   "op": "x",
+   "value": "8.562",
+   "result": null,
+   "source": "vehicle_symbols_observed.json [2018|FORD|F-150] (inferred from walks, not filed)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "model year 2018",
+   "op": "x",
+   "value": "1.49",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "22.07",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "-0.07",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.15",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "anti-theft NO DEVICE",
+   "op": "+",
+   "value": "0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 anti_theft"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "car type 1 DOMESTIC",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.61 \u00b7 'FORD F150 XLT' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "0.78",
+   "result": "17.21",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "deductible $500",
+   "op": "x",
+   "value": "0.92",
+   "result": "15.83",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 deductible; applied after vehicle factor as the site does (worksheet lists it in raw premium; same filed totals, fits 3 more walk points); rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.068",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.04",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.15",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "mileage 8001-10000",
+   "op": "+",
+   "value": "1.98",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.031",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "DRIVER FACTORS (Marcus Corvinfell (Spouse))",
+   "op": "x",
+   "value": "0.732 x 4.011",
+   "result": "46.48",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COMP",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.962",
+   "result": "45",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "base rate",
+   "op": "=",
+   "value": "25.11",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 base_rates"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "frequency band 3",
+   "op": "x",
+   "value": "0.9",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 freq table"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "severity band 13",
+   "op": "x",
+   "value": "0.91",
+   "result": "21",
+   "source": "PERR-134856483 \u00b7 territory H32 (ZIP 90034) p.9 \u00b7 manual p.8 sev table; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "multi-car discount",
+   "op": "x",
+   "value": "0.82",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.1 \u00b7 multi_car"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "symbol observed",
+   "op": "x",
+   "value": "1.845",
+   "result": null,
+   "source": "vehicle_symbols_observed.json [2018|FORD|F-150] (inferred from walks, not filed)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "model year 2018",
+   "op": "x",
+   "value": "1.49",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.3 \u00b7 model_year"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "RAW PREMIUM",
+   "op": "=",
+   "value": "",
+   "result": "47.34",
+   "source": "rounded to penny (worksheet)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "passive restraint (all rows equal)",
+   "op": "+",
+   "value": "0.01",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 passive_restraint"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "anti-lock brakes (all rows equal)",
+   "op": "+",
+   "value": "-0.03",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 anti_lock"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "car type 1 DOMESTIC",
+   "op": "+",
+   "value": "0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 vehicle list p.61 \u00b7 'FORD F150 XLT' (make+model+trim)"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "VEHICLE FACTOR",
+   "op": "x",
+   "value": "1.00",
+   "result": "47.34",
+   "source": "1 + sum of vehicle additives; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "deductible $500",
+   "op": "x",
+   "value": "0.92",
+   "result": "43.55",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.4 \u00b7 deductible; applied after vehicle factor as the site does (worksheet lists it in raw premium; same filed totals, fits 3 more walk points); rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "experience 14<24",
+   "op": "+",
+   "value": "-0.088",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.5 \u00b7 driving_experience"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "marital MARRIED 14<24",
+   "op": "+",
+   "value": "-0.02",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 marital"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "points 0",
+   "op": "+",
+   "value": "-0.2",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 points"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "academic OTHER",
+   "op": "+",
+   "value": "-0.015",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 academic"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "mileage 8001-10000",
+   "op": "+",
+   "value": "1.515",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 mileage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "usage commute",
+   "op": "+",
+   "value": "1.25",
+   "result": null,
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.6 \u00b7 usage"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "DRIVER FACTORS (Marcus Corvinfell (Spouse))",
+   "op": "x",
+   "value": "0.677 x 3.765",
+   "result": "111.00",
+   "source": "DF1*DF2; rounded to penny"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "COLL",
+   "step": "renewal 0 yrs x1.0; good driver yes",
+   "op": "x",
+   "value": "0.96",
+   "result": "107",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 renewal; PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 good_driver; rounded to whole"
+  },
+  {
+   "scope": "vehicle 2",
+   "coverage": "BIPD",
+   "step": "expense additive (gd, additional vehicle)",
+   "op": "+",
+   "value": "15.0",
+   "result": "619.0",
+   "source": "PERR-134856483 \u00b7 Rating Manual 07/01/26 \u00b7 p.7 \u00b7 expense_additive"
+  },
+  {
+   "scope": "policy",
+   "coverage": "FEES",
+   "step": "policy fee (new, 6 months, all drivers GD)",
+   "op": "+",
+   "value": "32",
+   "result": null,
+   "source": "Underwriting Guide (PERR-134905770, eff. 2026-07-10; document dated Aug 1 2025), p.18 'Policy, and Fraud Fees'"
+  },
+  {
+   "scope": "policy",
+   "coverage": "FEES",
+   "step": "fraud assessment $0.88 x 2",
+   "op": "+",
+   "value": "1.76",
+   "result": null,
+   "source": "Amount not printed in the filing (CDI pass-through). $0.88/vehicle inferred from walk fee totals (524/524 points, all 6-month new business)."
+  }
+ ]
+}

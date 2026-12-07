@@ -1,0 +1,21 @@
+{
+ "risk": "TESTB WALKELEVEN as named insured and only driver (DOB 2007-05-01, single female, licensed 2 yrs, CA); ZIP 90034, effective 2026-12-20; 2021 Toyota Prius L ECO/LE/XLE (site symbols 34/38), commute 12,000 mi, 9 mi one way; then + 2018 Ford F-150 SuperCrew pickup 4x4 (site symbols 34/18), commute 9,000 mi",
+ "coverages": "BIPD 30/60/15 only, Medical Payments as listed",
+ "rating_error_shown": false,
+ "steps": [
+  {"step": "Prius only, Good Student N, MED NONE", "total": "2457.00", "fees": "40.88"},
+  {"step": "Prius only, Good Student N, MED $500", "total": "2502.00", "fees": "40.88"},
+  {"step": "Prius only, Good Student N, MED $1,000", "total": "2528.00", "fees": "40.88", "med_line": "71.00"},
+  {"step": "Prius only, Good Student N, MED $2,000", "total": "2560.00", "fees": "40.88"},
+  {"step": "Prius only, Good Student Y, MED NONE", "total": "2249.00", "fees": "40.88"},
+  {"step": "Prius only, Good Student Y, MED $500", "total": "2286.00", "fees": "40.88"},
+  {"step": "Prius only, Good Student Y, MED $1,000", "total": "2308.00", "fees": "40.88", "med_line": "59.00"},
+  {"step": "Prius only, Good Student Y, MED $2,000", "total": "2335.00", "fees": "40.88"},
+  {"step": "Prius + F-150 (excess), Good Student Y, MED NONE", "total": "2151.00", "fees": "41.76"},
+  {"step": "Prius + F-150 (excess), Good Student Y, MED $500", "total": "2197.00", "fees": "41.76"},
+  {"step": "Prius + F-150 (excess), Good Student Y, MED $1,000", "total": "2223.00", "fees": "41.76", "med_line": "72.00"},
+  {"step": "Prius + F-150 (excess), Good Student Y, MED $2,000", "total": "2256.00", "fees": "41.76"}
+ ],
+ "discount_labels_two_vehicles": {"vehicle 1": "Good Student, Multi-Car", "vehicle 2": "Multi-Car"},
+ "finding": "Good Student MED factor fits only -0.1591..-0.1583 across these and the two-driver totals (manual p.6 prints (0.160))"
+}

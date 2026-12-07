@@ -1,0 +1,9 @@
+# The engine, extract/ and analysis/ scripts need only the standard library.
+# Phase 3 service and monitoring scripts:
+fastapi==0.165.2
+pydantic==2.14.4
+uvicorn==0.55.0
+httpx==0.29.0
+# canary_walk.py --walk and tests/test_ui.py; then: .venv/bin/playwright install chromium
+playwright==1.65.3
+pytest==9.2.0

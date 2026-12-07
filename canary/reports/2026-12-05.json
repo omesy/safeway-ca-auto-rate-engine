@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-05",
+ "results": [
+  {
+   "id": "insured-daughter-three-vehicles",
+   "ok": true,
+   "site": {
+    "total_premium": "5153.00",
+    "total_fees": "42.64",
+    "rating_error": false,
+    "issues": ""
+   },
+   "engine": {
+    "total_premium": "5153.00",
+    "total_fees": "42.64"
+   },
+   "steps": [
+    {
+     "vehicle": 1,
+     "site_symbols": [
+      34,
+      38
+     ]
+    },
+    {
+     "vehicle": 2,
+     "site_symbols": [
+      34,
+      18
+     ]
+    },
+    {
+     "vehicle": 3,
+     "site_symbols": [
+      13,
+      13
+     ]
+    }
+   ]
+  }
+ ]
+}
